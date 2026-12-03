@@ -1,0 +1,28 @@
+{
+ "about": "cl-8.strategy's own setup entry: its role repository, the repositories its work needs, its cell, environment and setup.",
+ "updated": "2026-12-03T15:55Z",
+ "agent": "cl-8.strategy@dinis",
+ "session": "session_015gaHdegf9H28BaMyWdBy8s",
+ "agent_repo": {
+  "repo": "SovereignWebsite/Site__Agent__Strategy",
+  "access": "push",
+  "area": "site/factory/dinis-cruz/cl-8/",
+  "why": "the agent's own role repository, attached at creation (source_url, dev): opinions, area and key are pushed here"
+ },
+ "needs": [
+  {"repo": "SovereignWebsite/Site__Agent__Decisions", "access": "read", "why": "cl-8.decisions's requests, records and keys/cl-8.decisions.json, to read each ask and verify records; add_repo answered read_available, public clone"},
+  {"repo": "SovereignWebsite/Site__Agent__Maestro", "access": "read", "why": "commits.md, jml-ascii.mjs and cl-8.maestro's view of the account; add_repo answered read_available, public clone"},
+  {"repo": "SovereignWebsite/Site__Agent__ABP", "access": "read", "why": "the agent.jml/1 standard and verify.mjs; add_repo answered read_available, public clone"}
+ ],
+ "cell": "Governance panel (serves all cells on cl-8)",
+ "environment": "Default (personal): network unrestricted; variables OPEN_ROUTER_KEY, SG_SEND_ACCESS_TOKEN (names only, not used); no setup script (get_environment, 3 Dec 15:50 UTC)",
+ "setup": [
+  "start with Site__Agent__Strategy as source_url (it was)",
+  "bash tools/setup-signing.sh cl-8.strategy@dinis <session URL> (sgit)",
+  "first commit: site/keys/cl-8.strategy.json only (8ee67b9)",
+  "area: agent.json, now.md, role.md, restart.md, setup.json, opinions/README.md; own entry in site/factory/index.json",
+  "JML joiner: jml.json and jml.txt"
+ ],
+ "status": "set up: key 8ee67b9; area and JML in the next commit",
+ "key": {"fingerprint": "sha256:53e884085d3799d2", "signing_fingerprint": "sha256:00e2183007813e6f"}
+}

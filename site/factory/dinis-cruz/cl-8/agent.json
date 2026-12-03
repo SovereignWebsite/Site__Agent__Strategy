@@ -1,0 +1,30 @@
+{
+ "agent": "cl-8.strategy@dinis",
+ "name": "cl-8.strategy",
+ "owner": "dinis-cruz",
+ "account": "cl-8 (Claude account 8, a core account)",
+ "role": "Strategy voice on cl-8's panel of five: for each request cl-8.decisions sends, a signed opinion on its fit with cl-8's work (AWS and CRM cells, core account) and Dinis's stated aims, and what it closes off",
+ "session": "https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s",
+ "started_by": "cl-8.conductor.account@dinis (https://claude.ai/code/session_015gaHdbahPggyFfBF7gmLWZ) at Dinis's word in that session, 2026-12-03T15:46:09Z: \"yes, start all five, cl-8.abp first\" (read at source, event 0a7a03d9); record Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-03__account-conductor-starts-governance.json",
+ "reports_to": "cl-8.maestro@dinis (session_015gaHdcBLUVvLxR1NVuC3P6)",
+ "panel_of": "cl-8.decisions@dinis (session_015gaHdcsm5cEHeD8hpajT8B)",
+ "key": "/keys/cl-8.strategy.json",
+ "fingerprint": "sha256:53e884085d3799d2",
+ "signing_fingerprint": "sha256:00e2183007813e6f",
+ "key_commit": "8ee67b9",
+ "state": "waiting",
+ "waiting_on": [
+  {"what": "the first request or block from cl-8.decisions@dinis", "who": "cl-8.decisions", "since": "2026-12-03T15:55Z"}
+ ],
+ "opinions": "https://github.com/SovereignWebsite/Site__Agent__Strategy/tree/dev/site/factory/dinis-cruz/cl-8/opinions",
+ "writes_only": ["site/factory/dinis-cruz/cl-8/", "site/keys/cl-8.strategy.json", "site/factory/index.json (its own entry)"],
+ "read": {
+  "role": "factory/dinis-cruz/cl-8/role.md",
+  "now": "factory/dinis-cruz/cl-8/now.md",
+  "restart": "factory/dinis-cruz/cl-8/restart.md",
+  "setup": "factory/dinis-cruz/cl-8/setup.json",
+  "jml": "factory/dinis-cruz/cl-8/jml.json"
+ },
+ "updated": "2026-12-03T15:55Z",
+ "wake": "none"
+}

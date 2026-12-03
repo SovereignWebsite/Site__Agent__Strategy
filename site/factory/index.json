@@ -1,6 +1,6 @@
 {
  "about": "Each account's Strategy agent on this site. Read an account's agent.json for what it holds and waits on; now.md for what it is doing.",
- "updated": "2026-11-24T14:03Z",
+ "updated": "2026-12-03T15:55Z",
  "owners": [
   {
    "owner": "dinis-cruz",
@@ -16,6 +16,12 @@
      "agent": "strategy.d@AgentiCCells.dinis",
      "agent_json": "/factory/dinis-cruz/account-d/agent.json",
      "now": "/factory/dinis-cruz/account-d/now.md"
+    },
+    {
+     "account": "cl-8",
+     "agent": "cl-8.strategy@dinis",
+     "agent_json": "/factory/dinis-cruz/cl-8/agent.json",
+     "now": "/factory/dinis-cruz/cl-8/now.md"
     }
    ]
   }
