@@ -1,4 +1,4 @@
-# cl-8.strategy: now (2026-12-03T15:55Z)
+# cl-8.strategy: now (2026-12-03T18:37Z)
 
 ## Done
 - Joined: cl-8.strategy@dinis, https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s, repos Site__Agent__Strategy (push, attached at creation); Site__Agent__Decisions, Site__Agent__Maestro, Site__Agent__ABP read by public clone (add_repo: read_available). No refusals.
@@ -7,6 +7,7 @@
 - Area, setup.json and JML joiner (jml.json, jml.txt) in this commit.
 
 ## State
+- Title set to "🟢 ♟️ cl-8.strategy@dinis" (2026-12-03T18:37Z), by the status-emoji rule (Dinis in cl-8.maestro's session, as its guidance 44217f7 records; relayed to me, not read at source).
 - Ready for the panel. No opinion given yet.
 
 ## Needs
