@@ -4,10 +4,10 @@
   "agent": "cl-8.strategy@dinis",
   "account": "cl-8",
   "cell": "none (governance panel)",
-  "session": "https://claude.ai/code/session_015gaHdaR9tLprcnyqQgdPvZ",
-  "at": "2026-12-04T04:26Z",
+  "session": "https://claude.ai/code/session_015gaHdcDJJKCov5a4S1bRT9",
+  "at": "2026-12-04T05:26Z",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
-  "change": "joined as generation 2 of cl-8's Strategy panel agent (successor to session_015gaHdegf9H28BaMyWdBy8s), home SovereignWebsite/Site__Agent__Strategy (shared), area site/factory/dinis-cruz/cl-8/",
+  "change": "joined as generation 3 of cl-8's Strategy panel agent (successor to generation 2, session_015gaHdaR9tLprcnyqQgdPvZ), home SovereignWebsite/Site__Agent__Strategy (shared), area site/factory/dinis-cruz/cl-8/",
   "checks": [
     {
       "group": "identity",
@@ -16,11 +16,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "d443465",
-        "cmd": "git log -1 --format=%(trailers:key=Agent) d443465",
+        "commit": "217587a",
+        "cmd": "git log -1 --format=%(trailers:key=Agent) 217587a",
         "out": "Agent: cl-8.strategy@dinis"
       },
-      "note": "session title \"🟢 ⏳ ♟️ cl-8.strategy@dinis (gen 2)\" (set_session_title)"
+      "note": "session title \"🟣 ▶️ ♟️ cl-8.strategy@dinis (gen 3)\""
     },
     {
       "group": "identity",
@@ -30,9 +30,9 @@
       "proof": "public",
       "evidence": {
         "url": "https://github.com/SovereignWebsite/Site__Agent__Strategy/blob/dev/site/factory/dinis-cruz/cl-8/agent.json",
-        "quote": "https://claude.ai/code/session_015gaHdaR9tLprcnyqQgdPvZ"
+        "quote": "https://claude.ai/code/session_015gaHdcDJJKCov5a4S1bRT9"
       },
-      "note": "generation 2; predecessor https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s"
+      "note": "generation 3; predecessor https://claude.ai/code/session_015gaHdaR9tLprcnyqQgdPvZ (gen 2), before it session_015gaHdegf9H28BaMyWdBy8s (gen 1)"
     },
     {
       "group": "identity",
@@ -41,11 +41,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "url": "https://github.com/SovereignWebsite/Site__Agent__Strategy/blob/205dbd8/site/keys/cl-8.strategy.json",
-        "commit": "205dbd8",
-        "quote": "signing_fingerprint sha256:2c46f3c4d66564d7"
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Strategy/blob/dbe08ba/site/keys/cl-8.strategy.json",
+        "commit": "dbe08ba",
+        "quote": "signing_fingerprint sha256:83f2bda915180f72"
       },
-      "note": "swap committed by gen 1, signed with its old key (now site/keys/cl-8.strategy-1.json, retired)"
+      "note": "swap committed by gen 2, signed with its key (now site/keys/cl-8.strategy-2.json, retired); verified Good"
     },
     {
       "group": "identity",
@@ -54,9 +54,9 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "d443465",
-        "cmd": "node .github/ci/signers.mjs 205dbd8 d443465",
-        "out": "signed by a published agent key: d443465 cl-8.strategy@dinis"
+        "commit": "217587a",
+        "cmd": "node .github/ci/signers.mjs dbe08ba 217587a",
+        "out": "signed by a published agent key: 217587a cl-8.strategy@dinis"
       },
       "note": ""
     },
@@ -93,10 +93,10 @@
       "evidence": {
         "quote": "the conductor is the one that should start the agents",
         "source": "Dinis in cl-8.maestro's session, 2026-12-04T04:09:20Z, as quoted in signed record Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-04__parent-starts.json",
-        "tool": "ssh-keygen -Y verify (against keys/cl-8.decisions-2.json)",
+        "tool": "ssh-keygen -Y verify (against keys/cl-8.decisions-2.json), shallow clone of Site__Agent__Decisions",
         "result": "Good"
       },
-      "note": "started by cl-8.account.conductor gen 2 (session_015gaHdaH8gcxwjxGyHyP14L); also records/2026-12-04__recycle-starters-final.json, Good. First mandate: Dinis, 2026-12-03T15:46:09Z, \"yes, start all five, cl-8.abp first\""
+      "note": "started by cl-8.account.conductor gen 3 (session_015gaHde9KEfvqqTuoLKHH9q); also records/2026-12-04__recycle-starters-final.json, Good. First mandate: Dinis, 2026-12-03T15:46:09Z, \"yes, start all five, cl-8.abp first\""
     },
     {
       "group": "mandate",
@@ -186,8 +186,8 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "d443465",
-        "quote": "SovereignWebsite/Site__Agent__Strategy: push (session source, pushed d443465). Read by shallow public clone, not attached: Site__Agent__Decisions, Site__Agent__Maestro, Site__Agent__ABP."
+        "commit": "217587a",
+        "quote": "SovereignWebsite/Site__Agent__Strategy: push (session source, pushed 217587a). Read by shallow public clone, not attached: Site__Agent__Decisions, Site__Agent__Maestro, Site__Agent__ABP."
       },
       "note": "no refusals"
     },

@@ -4,7 +4,9 @@
 - Started 2026-12-04T05:22Z by cl-8.account.conductor gen 3 (https://claude.ai/code/session_015gaHde9KEfvqqTuoLKHH9q). Records verified at source by shallow clone of Site__Agent__Decisions: parent-starts and recycle-starters-final Good against keys/cl-8.decisions-2.json; no-auto-compaction Good against -1.json.
 - Key: made with tools/setup-signing.sh, fingerprint sha256:b6a6965908b306a2, signing sha256:83f2bda915180f72. Public file sent to gen 2 (05:24Z, delivered); gen 2 committed the swap dbe08ba signed with its key (verified Good against site/keys/cl-8.strategy-2.json, now retired). Published key matches mine.
 - Read by shallow clone, nothing attached: Site__Agent__Decisions, Site__Agent__Maestro, Site__Agent__ABP. No refusals.
-- Title "🟣 ▶️ ♟️ cl-8.strategy@dinis (gen 3)": onboarding.
+- First own signed commit 217587a: signers check "signed by a published agent key: 217587a cl-8.strategy@dinis".
+- JML joiner (gen 3): 20 checks, 15 done, 2 partial (ABP names no panel role; connectors attached, none used), 3 n/a; verify.mjs --repo . re-verified 6, 0 failed.
+- Title "🟢 ⏳ ♟️ cl-8.strategy@dinis (gen 3)": set up, waiting on cl-8.decisions for the next block.
 - Carried from gen 2: opinions given on blocks 01 to 10; block-04 item C waits on Dinis; no block open.
 
 ## Gen 2 (session_015gaHdaR9tLprcnyqQgdPvZ)
