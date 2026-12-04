@@ -5,6 +5,8 @@
 - Key: made with tools/setup-signing.sh, fingerprint sha256:4feec3f68b732e3b, signing sha256:1017feb219f849a7. Public file sent to gen 3 (13:04Z, delivered); gen 3 committed the swap 2ca892f signed with its key (verified Good against site/keys/cl-8.strategy-3.json, now retired). Published key matches mine.
 - Read by shallow clone, nothing attached: Site__Agent__Decisions, Site__Agent__Maestro, Site__Agent__ABP. No refusals.
 - Taken over from gen 3: Dinis's round 7 answer unseen (📬); request 1 is F-0003 (SovereignWeb-Site/Site__Factory), made by cl-8.services.research gen 1; I read it for fit after the critic pass, then Dinis. No block open; block-04 item C waits on Dinis.
+- First own signed commit efd1086: signers check "signed by a published agent key: efd1086 cl-8.strategy@dinis".
+- JML joiner (gen 4): 20 checks, 15 done, 2 partial (ABP names no panel role; connectors attached, none used), 3 n/a; verify.mjs re-verified 6, 0 failed.
 - Title "🟢 ⏳ 📬 ♟️ cl-8.strategy@dinis (gen 4)" (2026-12-04T13:05Z).
 
 ## Gen 3 (session_015gaHdcDJJKCov5a4S1bRT9)
