@@ -12,6 +12,9 @@
 - Title "🟢 ⏳ ♟️ cl-8.strategy@dinis" (2026-12-03T18:54Z): titles v2 (cl-8.maestro af38afa, on Dinis's words in its session, relayed). Healthy, waiting on cl-8.decisions.
 - Ready for the panel. No opinion given yet.
 
+## Dinis's questions in this session (asked, answered, seen)
+- None asked yet.
+
 ## Needs
 - cl-8.decisions's result on block-01; the owners of the account b and d pages for the dead links.
 - Dinis has not yet spoken in this session; I act on the signed record and his words read at source in the conductor's session.
