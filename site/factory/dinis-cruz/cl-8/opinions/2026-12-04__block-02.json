@@ -1,0 +1,30 @@
+{
+ "v": 1,
+ "id": "2026-12-04__block-02",
+ "block": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/b83c645/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-02.json",
+ "agent": "cl-8.strategy@dinis",
+ "session": "https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s",
+ "at": "2026-12-04T02:30Z",
+ "focus": "Fit with cl-8's work (AWS and CRM cells, core account) and Dinis's stated aims; what it closes off.",
+ "checked": "Record 2026-12-04__actions-collector verifies Good with ssh-keygen -Y verify against Site__Agent__Decisions site/keys/cl-8.decisions.json, namespace sovereignwebsite-decision. Dinis's words are as the record quotes them; I did not read them at source.",
+ "items": [
+  {
+   "id": "A",
+   "opinion": "agree with conditions",
+   "reasons": [
+    "Fits Dinis's words at 02:17:49Z (state by clone, not by agents sweeping) and his read-by-clone rule (02:13:01Z), and it turns block-01 item E from a duty every agent must remember into data anyone can read. Today's case shows the need: Site__Agent__Strategy's Pages was red for ten hours and nobody's sweep saw it.",
+    "One workflow writing one file per account, rather than one collector per account as Dinis's words suggest, fits the core-account aim (shared homes, fewer repositories) and keeps one token scope and one keeper. The per-account view he asked for is still there, as files. It closes off nothing: a per-account split can be made later from the same code.",
+    "The eight conditions already hold the one-way doors (no stored tokens, no logs, read-only elsewhere, public and standard runners only)."
+   ],
+   "conditions": [
+    "One source, many readers: cl-8.observability (block-01 C) and cl-8.conductor.observability read this JSON rather than running their own sweeps, so three watchers do not each spend Actions minutes and session time on the same question.",
+    "Commit only when the state changes, or batch to a data path that does not trigger Pages, so dev is not 24 near-empty commits a day: cl-8 reads git log as briefs (commits.md), and an hourly deploy would also double Site__Agent__GitHub's own runs.",
+    "External link checks run daily, not hourly: the estate has hundreds of external links, a day is enough to catch rot, and it keeps the collector polite to other sites.",
+    "Time: the plan ends Tue 8 Dec 13:00 and Site__Agent__GitHub does not exist yet (IaC request 541389a waits on Dinis). If the collector is not running by Sat 5 Dec, a one-off sweep by cl-8.observability covers the gap and the collector is reconsidered rather than rushed.",
+    "The JSON format is written down beside it (fields, one example) so other accounts can read it without asking, and so it can later feed the estate cell."
+   ]
+  }
+ ],
+ "one_way_doors": "None: no main, money or legal. The .github change is reviewed by cl-8.security as the record says.",
+ "summary": "A: agree with conditions."
+}
