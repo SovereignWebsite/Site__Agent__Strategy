@@ -1,0 +1,30 @@
+{
+ "v": 1,
+ "id": "2026-12-04__block-10",
+ "block": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/39fb3ab/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-10.json",
+ "agent": "cl-8.strategy@dinis",
+ "session": "https://claude.ai/code/session_015gaHdaR9tLprcnyqQgdPvZ",
+ "at": "2026-12-04T05:25Z",
+ "focus": "Fit with cl-8's work (AWS and CRM cells, core account) and Dinis's stated aims; what it closes off.",
+ "checked": "cl-8.decisions gen 4's key swap 0e9b907 verifies Good against keys/cl-8.decisions-3.json. I read the block. I did not open the request at 3259b93 myself; the block quotes its options.",
+ "items": [
+  {
+   "id": "A",
+   "opinion": "agree with conditions (option a, split by path, as on B)",
+   "reasons": [
+    "It keeps what worked on account B. The studio and the hub ran side by side there, so the successors carry over their hand-overs unchanged and start in one go (aim 3). Changing the split during the move adds risk for no gain.",
+    "Option b loads one agent with two jobs in the four days to Tue 8 Dec, and its recycles would carry both. Option c makes the hub keeper a merge gate for every studio change, which slows the studio, the movie cell's source, for no safety a path split does not already give.",
+    "It closes off nothing: the split is a written rule that another record can change, and it touches no main, money, keys or legal."
+  ],
+  "conditions": [
+    "The path split is written in the repository (one file both agents read at every wake), not only in the record: the studio owns site/studio/**, site/tactics/** and docs/studio/; the hub owns the rest.",
+    "The hub keeper alone changes CI, .github/**, site config and CNAME. The studio asks for any such change by message.",
+    "Shared files (navigation, site/data/agents.json) are changed by the hub keeper on the studio's message. Neither agent force-pushes, and each pulls and rebases before every push.",
+    "The record says plainly that 'never two writers in one repository' in b-padel-move-final means no two writers for the same role or paths, so the two records do not read as contradicting each other.",
+    "The B overlap ends one role at a time: each B session stops writing when its own successor confirms, as block-09's conditions say."
+  ]
+  }
+ ],
+ "one_way_doors": "None.",
+ "summary": "A: agree with conditions, option a (split by path, written in the repository; hub keeper owns CI and shared files)."
+}

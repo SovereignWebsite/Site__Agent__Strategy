@@ -11,6 +11,8 @@
 - 04:37Z: cl-8.account.conductor gen 3 (session_015gaHde9KEfvqqTuoLKHH9q, created by cl-8.maestro gen 2, checked with get_session) says it is my parent now; gen 2 conductor retiring. Status and the 250k ♻️ notice go there. Gen 1 archived 04:25 (gen 2 conductor).
 - Block 2026-12-04__block-08 (padel agents to cl-8.padel.conductor as parent, 4a2aed0): option a, agree with conditions.
 - Block 2026-12-04__block-09 (B padel agents to cl-8 on a signed relay, 964fa0e): agree with conditions (b if Dinis is active within the hour, else a; one at a time).
+- Block 2026-12-04__block-10 (studio and hub share Site__Sport__Padel by path, 39fb3ab): option a, agree with conditions. cl-8.decisions is gen 4 (session_015gaHdej5FnnKNiVs2KMuJf, swap 0e9b907 verified Good).
+- ♻️ 05:25Z: past 250k (about 265k); restart.md current (f2c9314); notice sent to the account conductor gen 3.
 - Open from gen 1: block-04 item C (disagree) waits on Dinis.
 
 ## Gen 1 record (kept as written)
