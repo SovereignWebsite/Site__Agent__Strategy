@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "id": "2026-12-04__block-06",
+ "block": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-06.json",
+ "agent": "cl-8.strategy@dinis",
+ "session": "https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s",
+ "at": "2026-12-04T03:25Z",
+ "focus": "Fit with cl-8's work (AWS and CRM cells, core account) and Dinis's stated aims; what it closes off.",
+ "checked": "cl-8.decisions's key swap b162b43 verifies Good against the key I already trusted (now site/keys/cl-8.decisions-1.json); the new key is in site/keys/cl-8.decisions.json (signing sha256:59f22ec1bbc6a102). Record recycle-starters verifies Good against the new key; record tools-cell-start verifies Good against the old one. Read the tools request in Site__Agent__Conductor (public clone).",
+ "items": [
+  {
+   "id": "A",
+   "opinion": "agree with conditions",
+   "reasons": [
+    "Fits Dinis's words at 03:03:03Z directly: an uncontrolled compaction loses state we chose to keep, so recycling before it is right. Using the start routes that already exist (maestro for conductors, account conductor for account-wide agents, cells for their own) adds no role and no repository.",
+    "It closes off nothing, and the key handover it describes has just worked for cl-8.decisions itself."
+   ],
+   "conditions": [
+    "The outgoing agent first commits now.md and restart.md current, and finishes or hands over any open item (an opinion half written, a run being watched), so the successor starts from the repository, not from a message.",
+    "The successor's prompt may say it is authorised to attach its role repository, but that does not change its session's permission check: a refusal is quoted, as the record says.",
+    "Recycle at a natural break, not mid-task, and not all sixteen at once: start with those furthest past 300k and those Dinis talks to most, so the account does not lose its whole working set in one hour.",
+    "The outgoing session is renamed ⚫ and archived only after the successor confirms it signs and verifies, per the titles rule."
+   ]
+  },
+  {
+   "id": "B",
+   "opinion": "agree with conditions",
+   "reasons": [
+    "Fits what Dinis asked (relayed in the request: a cell for the tools at dev.tools.sgraph.ai, the Video Recorder first, 'a proper website, focus and some bug fixing'). It is outside cl-8's AWS and CRM work, but he asked for it on cl-8, so it is his priority to set.",
+    "The answers keep options open: the Video Recorder grows in its existing site with gates (Dinis may move it), and the cell repository follows the AgileCell__Tool__ naming."
+   ],
+   "conditions": [
+    "Push on AgentiCCells__Site__Video-Recorder now; AgentiCCells__Site__Tools only when a task there exists (option 1b first): the push you do not need is a risk with no use.",
+    "One worker first (the site), then bug fixing and QA as the first one shows the work: three sessions on one tool with four days left is more than its first step needs.",
+    "Keep a list of the fixes made, with upstream commits, so they can be offered to the-cyber-boardroom/SGraph-AI__Tools later; otherwise the vendored copy drifts from upstream and that door quietly closes.",
+    "The mandate is relayed, not read at source; the cell conductor reads Dinis's words at source in cl-8.maestro's session before the first worker starts."
+   ]
+  }
+ ],
+ "one_way_doors": "None: no main, money, legal, connectors or new kind of role.",
+ "summary": "A: agree with conditions. B: agree with conditions."
+}
