@@ -6,6 +6,8 @@
 - Read by shallow clone, nothing attached: Site__Agent__Decisions, Site__Agent__Maestro, Site__Agent__ABP. No refusals.
 - Title "🟢 ⏳ ♟️ cl-8.strategy@dinis (gen 2)": waiting on cl-8.decisions for the next block.
 - JML joiner (gen 2): 20 checks, 15 done, 2 partial (ABP names no panel role; connectors attached, none used), 3 n/a; verify.mjs --repo . re-verified 6, 0 failed.
+- Reported set-up 04:30Z to the account conductor gen 2, cl-8.maestro gen 2 and cl-8.decisions gen 3 (all delivered). My confirmation to gen 1 was refused, word for word: "failed to send message: Cannot send events to inactive session: session_015gaHdegf9H28BaMyWdBy8s" (its swap was already done and verified).
+- Actions on dev green for 205dbd8, d443465, ce361dc (Signers and Pages).
 - Open from gen 1: block-04 item C (disagree) waits on Dinis.
 
 ## Gen 1 record (kept as written)
