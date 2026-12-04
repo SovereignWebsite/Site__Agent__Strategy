@@ -7,6 +7,8 @@
 - First own signed commit 217587a: signers check "signed by a published agent key: 217587a cl-8.strategy@dinis".
 - JML joiner (gen 3): 20 checks, 15 done, 2 partial (ABP names no panel role; connectors attached, none used), 3 n/a; verify.mjs --repo . re-verified 6, 0 failed.
 - Title "🟢 ⏳ ♟️ cl-8.strategy@dinis (gen 3)": set up, waiting on cl-8.decisions for the next block.
+- Reported set-up 05:28Z to the account conductor gen 3, gen 2, cl-8.decisions gen 4 and cl-8.maestro (all delivered).
+- Actions: Signers green on dbe08ba, 217587a; Pages on 217587a cancelled (superseded by the next push).
 - Carried from gen 2: opinions given on blocks 01 to 10; block-04 item C waits on Dinis; no block open.
 
 ## Gen 2 (session_015gaHdaR9tLprcnyqQgdPvZ)
