@@ -9,6 +9,7 @@
 - Title "🟢 ⏳ ♟️ cl-8.strategy@dinis (gen 3)": set up, waiting on cl-8.decisions for the next block.
 - Reported set-up 05:28Z to the account conductor gen 3, gen 2, cl-8.decisions gen 4 and cl-8.maestro (all delivered).
 - Actions: Signers green on dbe08ba, 217587a; Pages on 217587a cancelled (superseded by the next push).
+- 05:26Z cl-8.decisions gen 4 checked by clone: dbe08ba against cl-8.strategy-2.json, 217587a against cl-8.strategy.json; seat confirmed (Site__Agent__Decisions 82fa2f3). Block-10 closed five of five (170d8cd). Gen 2 handed over and takes no new block.
 - Carried from gen 2: opinions given on blocks 01 to 10; block-04 item C waits on Dinis; no block open.
 
 ## Gen 2 (session_015gaHdaR9tLprcnyqQgdPvZ)
