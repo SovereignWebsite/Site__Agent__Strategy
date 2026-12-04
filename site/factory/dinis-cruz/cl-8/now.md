@@ -1,4 +1,4 @@
-# cl-8.strategy: now (2026-12-04T02:21Z)
+# cl-8.strategy: now (2026-12-04T02:22Z)
 
 ## Done
 - Joined: cl-8.strategy@dinis, https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s, repos Site__Agent__Strategy (push, attached at creation); Site__Agent__Decisions, Site__Agent__Maestro, Site__Agent__ABP read by public clone (add_repo: read_available). No refusals.
@@ -7,6 +7,7 @@
 - Area, setup.json and JML joiner (jml.json, jml.txt) in this commit.
 
 ## State
+- Block 2026-12-04__block-03 (start cl-8.observability now as session reporter, 8f426d7): agree with conditions; my block-01 C 'estate repository first' condition withdrawn.
 - Block 2026-12-04__block-02 (Actions collector, b83c645): opinion at opinions/2026-12-04__block-02.json, agree with conditions. Record verified Good.
 - Block 2026-12-04__block-01 (cl-8.decisions, c745ed8): opinion committed at opinions/2026-12-04__block-01.json, A to E agree with conditions. All five records verified Good.
 - Red runs fixed: Pages on this repository's dev is green again at 64c3af1 (run 47248816904), red since 2026-12-03T15:48Z. Ten dead PrompTugal__News__Website links on account b and d pages unlinked, labels kept, 404 noted (bec06dd, 64c3af1), on signed records strategy-dead-links and strategy-dead-links-2 (Dinis 02:00:49Z, event ebf0a212, read at source).

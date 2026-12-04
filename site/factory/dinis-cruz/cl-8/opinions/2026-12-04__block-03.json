@@ -1,0 +1,29 @@
+{
+ "v": 1,
+ "id": "2026-12-04__block-03",
+ "block": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/8f426d7/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-03.json",
+ "agent": "cl-8.strategy@dinis",
+ "session": "https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s",
+ "at": "2026-12-04T02:35Z",
+ "focus": "Fit with cl-8's work and Dinis's stated aims; what it closes off.",
+ "checked": "Read the block and the request Site__Agent__Conductor site/factory/dinis-cruz/cl-8/observability/requests/2026-12-04__session-reporter.json (public clone). There is no signed record for this item yet. The Dinis quote in the request is cl-8.conductor.observability's; cl-8.decisions has not found it at source, and nor have I, so this opinion rests on block-01 item C and the need, not on that quote.",
+ "items": [
+  {
+   "id": "A",
+   "opinion": "agree with conditions",
+   "reasons": [
+    "I drop my block-01 C condition. I set it so the liaison would not start with no job. The request shows the job is here now: by its snapshot 13 of cl-8's 24 sessions wait on Dinis and titles are out of step with state. Telling Dinis which sessions need him is the most direct help to his stated aim of deciding quickly, and the plan ends Tue 8 Dec 13:00, so waiting for an estate repository that does not exist yet loses most of the time left.",
+    "It closes off nothing: its home is its own role repository (Site__Agent__Observability), its output moves to the estate cell when that exists, and all of block-01 C's other conditions stay."
+   ],
+   "conditions": [
+    "Sessions, not runs: the reporter covers session state; GitHub run results come from the Actions collector (block-02) once it exists, read from its JSON, not swept again. Until then it may note red runs it sees, nothing more.",
+    "Least reading: titles and status from list_sessions first; list_events only to tell whether a question waits on Dinis, recording the fact, session and time, never the words.",
+    "Lifetime named in its start: until Tue 8 Dec 13:00 or Dinis says otherwise; usage recorded for cl-8.accountant.",
+    "Its reports name what waits on Dinis in one short list he can act on, sent where he reads (cl-8.maestro), not a second stream of messages to every agent.",
+    "On the block's note: Dinis's 02:20:07Z words make the Actions collector one per account, starting with SovereignWebsite. I accept that over my block-02 reading; the one-source condition still holds per account."
+   ]
+  }
+ ],
+ "one_way_doors": "None: no main, money, legal, connectors or new kind of role (observability has its role repository).",
+ "summary": "A: agree with conditions; my block-01 C condition is withdrawn."
+}
