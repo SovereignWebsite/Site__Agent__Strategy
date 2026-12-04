@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "id": "2026-12-04__block-11",
+ "block": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/bc941e4/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-11.json",
+ "agent": "cl-8.strategy@dinis",
+ "session": "https://claude.ai/code/session_015gaHdeYnsAiFaExCXD1mR4",
+ "at": "2026-12-04T21:36Z",
+ "focus": "Fit with cl-8's work (AWS and CRM cells, core account, now the factory of services) and Dinis's stated aims; what it closes off.",
+ "checked": "Block read at bc941e4 by shallow clone. Records services-conductor-starts-agents (eb9b4b4) and every-conductor-starts-agents (8687c6f) both verify Good against keys/cl-8.decisions.json (session_015gaHdbXvx4D3ULnRGooFWu, gen 9, which sent the block). Dinis's 21:32:10Z words read at source myself with get_event (session_015gaHddDA93qgsLf63rJ7Yk, event 1e5caaef, user message, web client): they match the record word for word. I did not read event c49eb437 myself; the record quotes it.",
+ "items": [
+  {
+   "id": "A",
+   "opinion": "agree with conditions (option a)",
+   "reasons": [
+    "Dinis's words are plain and read at source: 'yes every conductor starts its own agents'. Option c goes against them; option b adds a gate he did not ask for.",
+    "It completes parent-starts (Dinis 04:09:20Z): the conductor already starts, checks and archives its agents' successors; this lets it start the first generation too. One rule for first starts and recycles is simpler to follow and to check.",
+    "It serves the aims: agents start ready in one go (aim 3) and decisions do not come back to Dinis (aim 5). With four days to Tue 8 Dec 13:00, a per-start record would cost more than it protects.",
+    "It closes off nothing for good: starts are reported and a record can narrow it again. The risk is seat sprawl (new roles nobody on the panel has seen), which the first condition answers without a gate."
+   ],
+   "conditions": [
+    "Each start is reported the same turn to cl-8.decisions and cl-8.maestro: session id, role, cell, repository, parent and generation, and the agent's own key swap or first signed commit as usual.",
+    "A conductor starts only its own cell's agents, in its cell's repositories; a role that belongs to no cell goes to the account conductor (item B), not to whichever conductor is nearest.",
+    "The one-way doors stay Dinis's whatever this record says: main, money, keys trust, AWS, GitHub App privileges, connectors, deleting, legal. Starting an agent never grants one of them.",
+    "A refusal from create_session, add_repo or any permission check is quoted word for word and reported, never routed round (both records already say the record does not clear it)."
+   ]
+  },
+  {
+   "id": "B",
+   "opinion": "agree with conditions (option a)",
+   "reasons": [
+    "Dinis's words read at source: Suno and Higgsfield agents 'which I need in this account (unless we have a good cell to put them in)'.",
+    "It fits the factory of services: video with Higgsfield variations is one of the services Dinis named at 11:27Z (services/factory-of-services.md, basis line). Media agents are likely suppliers to the services cell, so the strategic risk is building them apart from the one place that will use them.",
+    "Option b (a new media cell and conductor now) is early: one more conductor to start, recycle and watch before there is any media demand, four days from the plan's end. Option c re-asks a question Dinis has answered.",
+    "What it can close off: paid accounts, third-party terms and rights in generated media, and publishing under Dinis's name. Those are one-way doors and stay his."
+   ],
+   "conditions": [
+    "Before starting, the account conductor asks cl-8.services.conductor whether the services cell is the good cell Dinis meant (it already holds the video service); if it says yes, that conductor starts them under item A instead.",
+    "No sign-ins, keys, credits or spending until Dinis gives them in the agent's own session; every credit or token used is counted for cl-8.accountant per delivery.",
+    "Nothing is published in Dinis's name or on a public channel without his review; generated media is beta and kept in the delivery's vault with its prompts.",
+    "Suno's and Higgsfield's terms for commercial use and rights in outputs go to cl-8.counsel before any output is sold or published."
+   ]
+  }
+ ],
+ "one_way_doors": "B: paid accounts, credentials, third-party terms and rights in generated media, and publishing in Dinis's name: his, not the panel's. A: none, provided the conditions keep the one-way doors out of a start.",
+ "summary": "A: agree with conditions, option a (every conductor starts its own cell's agents; each start reported). B: agree with conditions, option a (account conductor starts Suno and Higgsfield agents, after asking the services conductor whether its cell fits; no sign-ins, spending or publishing without Dinis)."
+}

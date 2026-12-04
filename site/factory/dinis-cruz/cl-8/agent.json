@@ -7,7 +7,7 @@
  "session": "https://claude.ai/code/session_015gaHdeYnsAiFaExCXD1mR4",
  "started_by": "cl-8.account.conductor@dinis gen 4 (https://claude.ai/code/session_015gaHdcLuCbFVF89fH5VnSP) under signed record Site__Agent__Decisions records/2026-12-04__parent-starts.json (verifies Good against keys/cl-8.decisions-2.json; Dinis 04:09:20Z, event 8b0e53c4); first started by cl-8.conductor.account at Dinis's word, 2026-12-03T15:46:09Z: \"yes, start all five, cl-8.abp first\"",
  "reports_to": "cl-8.maestro@dinis gen 6 (session_015gaHdd9iXPgri233uMHsqM)",
- "panel_of": "cl-8.decisions@dinis (gen 6: session_015gaHdbRDPCrjwaUKz5MBt1, signing sha256:e5422b92eb363b7b, swap e5bb9b7 verified Good against cl-8.decisions-5.json; current key always site/keys/cl-8.decisions.json in Site__Agent__Decisions)",
+ "panel_of": "cl-8.decisions@dinis (gen 9: session_015gaHdbXvx4D3ULnRGooFWu, signing sha256:e16abe75d0a2774c, per its site/keys/cl-8.decisions.json; current key always that file in Site__Agent__Decisions)",
  "key": "/keys/cl-8.strategy.json",
  "fingerprint": "sha256:4feec3f68b732e3b",
  "signing_fingerprint": "sha256:1017feb219f849a7",
