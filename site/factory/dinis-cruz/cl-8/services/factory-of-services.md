@@ -43,6 +43,11 @@ No price, customer or sales figure below is real: every one is an open question 
 3. Scope: administration and members on all current and future repositories is wide; "only select repositories" would narrow it. App privileges are his decision.
 4. Next: cl-8.maestro gen 5 starts cl-8.services.conductor gen 1 with its first repository in SovereignWeb-Site.
 
+## 0e. Round 6 (this session, 11:54Z): agent account
+1. Dinis connected the agent GitHub account these sessions work from to SovereignWeb-AI, SovereignWeb-Org and SovereignWeb-Site as a member, and made it owner of SovereignWeb-Site (screenshot).
+2. Checked at 11:54Z with list_repos: no SovereignWeb-* repository is visible to sessions yet; the organisations are empty, so whether sessions can push there is still unproven.
+3. Sent to cl-8.services.conductor gen 1 and cl-8.maestro gen 5.
+
 ## 1. What a service is (round 1 shape)
 1. One request in, one result out with a clear end: a zip, a vault, a published page or a published video.
 2. Beta, no price; each page asks for interest or a request, and counts demand.
