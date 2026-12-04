@@ -33,10 +33,10 @@
   "setup": "factory/dinis-cruz/cl-8/setup.json",
   "jml": "factory/dinis-cruz/cl-8/jml.json"
  },
- "updated": "2026-12-04T05:27Z",
+ "updated": "2026-12-04T05:33Z",
  "wake": "none",
  "title": "🟢 ⏳ ♟️ cl-8.strategy@dinis (gen 3)",
  "previous": "gen 2 session_015gaHdaR9tLprcnyqQgdPvZ, key site/keys/cl-8.strategy-2.json (retired); gen 1 session_015gaHdegf9H28BaMyWdBy8s, key site/keys/cl-8.strategy-1.json (retired)",
  "generation": 3,
- "parent": "cl-8.account.conductor@dinis gen 3 (session_015gaHde9KEfvqqTuoLKHH9q)"
+ "parent": "cl-8.account.conductor@dinis gen 4 (session_015gaHdcLuCbFVF89fH5VnSP), replacing gen 3 (session_015gaHde9KEfvqqTuoLKHH9q) which started me"
 }
