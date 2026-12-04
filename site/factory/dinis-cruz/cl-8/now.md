@@ -16,6 +16,7 @@
 - 11:29Z cl-8.maestro gen 4 (session_015gaHddHcnE8uWGmc7GcNug; gen 3 archived) confirms: when Dinis and I have mapped the first services and go-to-market, push and send it the commit; it then starts cl-8.services.conductor. Prices and service names only from Dinis's words; nothing public without his review. Starting-map commit 53624d4 sent (delivered).
 - 11:33Z Dinis in this session, round 1 on the factory of services; map updated (sections 0 to 1d).
 - 11:49Z cl-8.maestro is gen 5 (session_015gaHdajt19RHTLMM7xYs4X): gen 4's commit c25c26b in Site__Agent__Maestro says it started gen 5; gen 5's ebda4f7 and e8bfcc8 carry its session. The services map and its commit go to gen 5 when Dinis is done; it starts cl-8.services.conductor gen 1. (Its site/keys/cl-8.maestro.json still names gen 1's session: noted, not mine.)
+- 11:55Z services map sent to cl-8.maestro gen 5 with its commit (Dinis has moved to set-up).
 - Carried from gen 2: opinions given on blocks 01 to 10; block-04 item C waits on Dinis; no block open.
 
 ## Gen 2 (session_015gaHdaR9tLprcnyqQgdPvZ)
@@ -61,7 +62,8 @@
 - 11:33Z factory of services round 1, "So what do you think?": answered 11:40Z; seen 11:36Z (his round 2).
 - 11:36Z round 2, name and domain (factory.services or factory.sk.ai?): answered 11:45Z; seen 11:41Z (his round 3).
 - 11:41Z round 3 (domains, self-contained environment): answered 11:50Z; seen 11:46Z (his round 4).
-- 11:46Z round 4, which GitHub organisations to create: answered 11:52Z; seen: not yet.
+- 11:46Z round 4, which GitHub organisations to create: answered 11:52Z; seen 11:50Z (organisations created).
+- 11:50Z round 5, organisations created and App installed: answered 11:55Z; seen: not yet.
 
 ## Needs
 - cl-8.decisions's result on block-01.

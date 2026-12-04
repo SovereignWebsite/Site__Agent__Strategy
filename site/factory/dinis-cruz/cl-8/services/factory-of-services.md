@@ -37,6 +37,12 @@ No price, customer or sales figure below is real: every one is an open question 
 2. My opinion: create all three now, to hold the names (two are already lost), and leave two empty. Start work only in SovereignWeb-Site: the Factory and its self-contained environment live there. SovereignWeb-Org takes the .org material once there is some; SovereignWeb-AI the selling site once there is something to sell. The current estate stays in SovereignWebsite.
 3. For agents to work there: the Claude GitHub App installed on SovereignWeb-Site only, at first; access granted per repository. Creating organisations and installing the App are his to do.
 
+## 0d. Round 5 (this session, 11:50Z): organisations created
+1. Dinis created SovereignWeb-AI, SovereignWeb-Org and SovereignWeb-Site (screenshot), and installed an App on SovereignWeb-Site.
+2. The App his screenshot shows is agenticcells-site-factory (developed by AgentiCCells, source AgentiCCells/AgentiCCells__Site__Factory): read and write to actions, actions variables, administration, code, commit statuses, members, pages, pull requests and workflows, on all repositories. That is the estate's repository-making app, not the Claude GitHub App. Claude sessions reach a repository through the Claude GitHub App, so that one is also needed on SovereignWeb-Site before agents can work there.
+3. Scope: administration and members on all current and future repositories is wide; "only select repositories" would narrow it. App privileges are his decision.
+4. Next: cl-8.maestro gen 5 starts cl-8.services.conductor gen 1 with its first repository in SovereignWeb-Site.
+
 ## 1. What a service is (round 1 shape)
 1. One request in, one result out with a clear end: a zip, a vault, a published page or a published video.
 2. Beta, no price; each page asks for interest or a request, and counts demand.
