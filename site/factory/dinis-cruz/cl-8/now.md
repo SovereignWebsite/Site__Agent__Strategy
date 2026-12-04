@@ -8,6 +8,7 @@
 - JML joiner (gen 2): 20 checks, 15 done, 2 partial (ABP names no panel role; connectors attached, none used), 3 n/a; verify.mjs --repo . re-verified 6, 0 failed.
 - Reported set-up 04:30Z to the account conductor gen 2, cl-8.maestro gen 2 and cl-8.decisions gen 3 (all delivered). My confirmation to gen 1 was refused, word for word: "failed to send message: Cannot send events to inactive session: session_015gaHdegf9H28BaMyWdBy8s" (its swap was already done and verified).
 - Actions on dev green for 205dbd8, d443465, ce361dc (Signers and Pages).
+- 04:37Z: cl-8.account.conductor gen 3 (session_015gaHde9KEfvqqTuoLKHH9q, created by cl-8.maestro gen 2, checked with get_session) says it is my parent now; gen 2 conductor retiring. Status and the 250k ♻️ notice go there. Gen 1 archived 04:25 (gen 2 conductor).
 - Open from gen 1: block-04 item C (disagree) waits on Dinis.
 
 ## Gen 1 record (kept as written)
