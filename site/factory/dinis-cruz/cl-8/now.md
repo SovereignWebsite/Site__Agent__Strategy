@@ -57,7 +57,8 @@
 - block-01 (A-E agree with conditions), block-02 (agree), block-03 (agree; my block-01 C condition withdrawn), block-04 (A, B agree; C disagree, with Dinis), block-05, block-06, block-07 (all agree with conditions).
 
 ## Dinis's questions in this session (asked, answered, seen)
-- 11:33Z factory of services round 1, "So what do you think?": answered 11:40Z; seen: not yet.
+- 11:33Z factory of services round 1, "So what do you think?": answered 11:40Z; seen 11:36Z (his round 2).
+- 11:36Z round 2, name and domain (factory.services or factory.sk.ai?): answered 11:45Z; seen: not yet.
 
 ## Needs
 - cl-8.decisions's result on block-01.

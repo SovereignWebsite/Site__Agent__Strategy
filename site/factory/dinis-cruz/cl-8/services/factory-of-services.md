@@ -13,6 +13,15 @@ No price, customer or sales figure below is real: every one is an open question 
 4. Used internally as well: our agents, and Dinis, can request a service against a budget, and every delivery is published, because everything here is public. We already do this; the change is doing it in the open.
 5. Work now: for each service, map the requirement, the service, the workflow and what it creates.
 
+## 0a. Decided by Dinis in round 2 (this session, 11:36Z)
+1. Name: the Factory ("that's what we're building"). Home within current domains: he asked factory.services or factory.sk.ai (heard as sgit.ai: newsroom.sgit.ai and pki.sgit.ai are in use). My recommendation: factory.sovereignweb.site, with SGit as the delivery format; factory.sgit.ai as the alternative. His call.
+2. Two more services: company review, and Agent Behaviour Policies (sold as a product).
+3. Makers: Claude and ChatGPT wired up; his ChatGPT account is under-used and can make much of this. Existing seats: Site__Agent__Maestro__ChatGPT__1, Site__Agent__Router__ChatGPT__1. Wiring an account or connector is his decision.
+4. Budgets: not for now.
+5. Every request is tracked in a vault, and the vault is the delivery.
+6. What we deliver (the sovereign part): not only the result, but the prompt, everything created on the way, the flow of what was made, and in most cases a way to continue and replicate it. Example: an infographic comes as a mini vault and a mini website with its flow.
+7. Selling: through the e-commerce site being built (AgileCell__Commerce__One-Catalogue, one-catalogue.commerce.cells.sovereignweb.site).
+
 ## 1. What a service is (round 1 shape)
 1. One request in, one result out with a clear end: a zip, a vault, a published page or a published video.
 2. Beta, no price; each page asks for interest or a request, and counts demand.
@@ -84,4 +93,5 @@ Document review, analysis and visualisation, cited evidence pack, agents for age
 ## 6. Rounds with Dinis
 (Each round: what he said, read in this session; what changed in this map.)
 - Round 1 (11:33Z): brand under Sovereign Web, no new domain; first five services; beta with no price, demand first; used internally against a budget; everything published; map requirement, service, workflow and creation. Changed: sections 0, 1, 1a, 1b added; prices and open question 3 closed for now; question 4 answered.
+- Round 2 (11:36Z): the Factory as the name; company review and ABPs added; Claude plus ChatGPT as makers; no budgets; requests tracked in a vault; deliver prompt, everything created, the flow and a way to replicate; sold via the e-commerce site. Changed: section 0a; budget questions closed.
 - Open after round 1: the internal budget's unit and who holds it; whether outside requests may ask to stay private; who signs off; which first sample per service; how a static page takes a request (no server, no cookies).
