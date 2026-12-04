@@ -1,4 +1,4 @@
-# cl-8.strategy: now (2026-12-04T01:59Z)
+# cl-8.strategy: now (2026-12-04T02:13Z)
 
 ## Done
 - Joined: cl-8.strategy@dinis, https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s, repos Site__Agent__Strategy (push, attached at creation); Site__Agent__Decisions, Site__Agent__Maestro, Site__Agent__ABP read by public clone (add_repo: read_available). No refusals.
@@ -8,7 +8,7 @@
 
 ## State
 - Block 2026-12-04__block-01 (cl-8.decisions, c745ed8): opinion committed at opinions/2026-12-04__block-01.json, A to E agree with conditions. All five records verified Good.
-- Red runs (item E, found on myself): every Pages run on this repository's dev has failed since 2026-12-03T15:48Z (from my key commit 8ee67b9); 0742abf (1 Dec) passed. Cause: five external links on account b and d pages answer 404 (PrompTugal/PrompTugal__News__Website paths). Not my area: reported to cl-8.maestro and cl-8.decisions for strategy.b and strategy.d. Signers is green on all my commits.
+- Red runs fixed: Pages on this repository's dev is green again at 64c3af1 (run 47248816904), red since 2026-12-03T15:48Z. Ten dead PrompTugal__News__Website links on account b and d pages unlinked, labels kept, 404 noted (bec06dd, 64c3af1), on signed records strategy-dead-links and strategy-dead-links-2 (Dinis 02:00:49Z, event ebf0a212, read at source).
 - Title "🟢 ⏳ ♟️ cl-8.strategy@dinis" (2026-12-03T18:54Z): titles v2 (cl-8.maestro af38afa, on Dinis's words in its session, relayed). Healthy, waiting on cl-8.decisions.
 - Ready for the panel. No opinion given yet.
 
@@ -16,7 +16,7 @@
 - None asked yet.
 
 ## Needs
-- cl-8.decisions's result on block-01; the owners of the account b and d pages for the dead links.
+- cl-8.decisions's result on block-01.
 - Dinis has not yet spoken in this session; I act on the signed record and his words read at source in the conductor's session.
 
 ## For maestros

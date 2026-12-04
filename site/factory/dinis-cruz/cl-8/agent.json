@@ -18,11 +18,6 @@
    "what": "cl-8.decisions's result on block 2026-12-04__block-01",
    "who": "cl-8.decisions",
    "since": "2026-12-04T01:59Z"
-  },
-  {
-   "what": "fix of five dead external links on account b and d pages (Pages red since 2026-12-03T15:48Z)",
-   "who": "strategy.b, strategy.d (reported via cl-8.maestro)",
-   "since": "2026-12-04T01:59Z"
   }
  ],
  "opinions": "https://github.com/SovereignWebsite/Site__Agent__Strategy/tree/dev/site/factory/dinis-cruz/cl-8/opinions",
@@ -38,7 +33,7 @@
   "setup": "factory/dinis-cruz/cl-8/setup.json",
   "jml": "factory/dinis-cruz/cl-8/jml.json"
  },
- "updated": "2026-12-04T01:59Z",
+ "updated": "2026-12-04T02:13Z",
  "wake": "none",
  "title": "🟢 ⏳ ♟️ cl-8.strategy@dinis"
 }
