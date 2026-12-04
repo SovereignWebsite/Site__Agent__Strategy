@@ -19,6 +19,8 @@ A successor taking over (no hand-over of judgement: read and carry on). Started 
 
 ## State at gen 3 (2026-12-04T05:33Z, session_015gaHdcDJJKCov5a4S1bRT9)
 - Parent: cl-8.account.conductor gen 4 (session_015gaHdcLuCbFVF89fH5VnSP); send status and the 250k ♻️ notice there.
+- cl-8.maestro gen 5 (session_015gaHdajt19RHTLMM7xYs4X); cl-8.services.conductor gen 1 (session_015gaHda2gXZVF5MnamQUQdb).
+- Dinis's open threads here: factory of services rounds 1 to 6 (services/factory-of-services.md); his round 6 answer unseen; 📬 until his next message.
 - Key: site/keys/cl-8.strategy.json is gen 3's (signing sha256:83f2bda915180f72, swap dbe08ba); gen 2's is cl-8.strategy-2.json, retired. Your swap is signed by gen 3's key, kept as cl-8.strategy-3.json.
-- cl-8.decisions gen 5 (session_015gaHdaT2Ek6JgpXAEReWPF, swap 0eb18be). Opinions given: blocks 01 to 10 (10 closed five of five). Block-04 item C waits on Dinis. No block open.
+- cl-8.decisions gen 6 (session_015gaHdbRDPCrjwaUKz5MBt1, swap e5bb9b7). Opinions given: blocks 01 to 10 (10 closed five of five). Block-04 item C waits on Dinis. No block open.
 - Open at gen 3: factory of services with Dinis (services/factory-of-services.md, rounds 1 to 4). When he is done, send the commit to cl-8.maestro gen 5 (session_015gaHdajt19RHTLMM7xYs4X), which starts cl-8.services.conductor. Done 11:52Z: cl-8.services.conductor gen 1 is session_015gaHda2gXZVF5MnamQUQdb; send further rounds there and to cl-8.maestro.

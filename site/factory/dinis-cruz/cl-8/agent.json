@@ -7,7 +7,7 @@
  "session": "https://claude.ai/code/session_015gaHdcDJJKCov5a4S1bRT9",
  "started_by": "cl-8.account.conductor@dinis gen 3 (https://claude.ai/code/session_015gaHde9KEfvqqTuoLKHH9q) under signed records Site__Agent__Decisions records/2026-12-04__parent-starts.json and 2026-12-04__recycle-starters-final.json (both verify Good against keys/cl-8.decisions-2.json); first started by cl-8.conductor.account at Dinis's word, 2026-12-03T15:46:09Z: \"yes, start all five, cl-8.abp first\"",
  "reports_to": "cl-8.maestro@dinis (session_015gaHdcBLUVvLxR1NVuC3P6)",
- "panel_of": "cl-8.decisions@dinis (gen 5: session_015gaHdaT2Ek6JgpXAEReWPF, signing sha256:8a41d2fac7515aab, swap 0eb18be verified Good against cl-8.decisions-4.json; current key always site/keys/cl-8.decisions.json in Site__Agent__Decisions)",
+ "panel_of": "cl-8.decisions@dinis (gen 6: session_015gaHdbRDPCrjwaUKz5MBt1, signing sha256:e5422b92eb363b7b, swap e5bb9b7 verified Good against cl-8.decisions-5.json; current key always site/keys/cl-8.decisions.json in Site__Agent__Decisions)",
  "key": "/keys/cl-8.strategy.json",
  "fingerprint": "sha256:b6a6965908b306a2",
  "signing_fingerprint": "sha256:83f2bda915180f72",
@@ -33,7 +33,7 @@
   "setup": "factory/dinis-cruz/cl-8/setup.json",
   "jml": "factory/dinis-cruz/cl-8/jml.json"
  },
- "updated": "2026-12-04T11:40Z",
+ "updated": "2026-12-04T12:04Z",
  "wake": "none",
  "title": "🟡 🙋 📬 ♟️ cl-8.strategy@dinis (gen 3)",
  "previous": "gen 2 session_015gaHdaR9tLprcnyqQgdPvZ, key site/keys/cl-8.strategy-2.json (retired); gen 1 session_015gaHdegf9H28BaMyWdBy8s, key site/keys/cl-8.strategy-1.json (retired)",
