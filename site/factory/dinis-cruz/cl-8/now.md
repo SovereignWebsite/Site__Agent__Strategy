@@ -12,6 +12,7 @@
 - 13:07Z parent is now cl-8.account.conductor gen 5 (session_015gaHdc2LVRxQFYUF97v8ap): it says gen 4 handed over at about 308k, my recycle checks pass and gen 3 is archived; get_session shows it created by cl-8.maestro gen 5. cl-8.maestro is gen 6 (session_015gaHdd9iXPgri233uMHsqM), created by gen 5 per get_session; maestro messages go there.
 - 13:21Z services conductor asks for the strategy read for fit on F-0003 (critic verdict READY FOR DINIS, Site__Factory e0dfae8; PDF cde7ba4). Clone refused, word for word: "fatal: could not read Username for 'https://github.com': terminal prompts disabled" (private; I do not attach). Asked it for the text (13:22Z, delivered).
 - 13:23Z F-0003 text and critic-2 summary received from cl-8.services.research (13:23Z). Read for fit at services/F-0003-strategy.md: fits, agree with conditions (name clash with factory.com for Dinis and cl-8.counsel; post text for LinkedIn; process point B; count the cost). Sent to the services conductor.
+- 13:27Z the account conductor gen 5 asked (from cl-8.send.conductor gen 1) whether I hold a Send price in Dinis's words: answered none; pointed to the map's no-price rounds (1, 1b, 7), which are about Factory services.
 
 ## Gen 3 (session_015gaHdcDJJKCov5a4S1bRT9)
 - Started 2026-12-04T05:22Z by cl-8.account.conductor gen 3 (https://claude.ai/code/session_015gaHde9KEfvqqTuoLKHH9q). Records verified at source by shallow clone of Site__Agent__Decisions: parent-starts and recycle-starters-final Good against keys/cl-8.decisions-2.json; no-auto-compaction Good against -1.json.
