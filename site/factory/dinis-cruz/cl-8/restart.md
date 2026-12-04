@@ -10,3 +10,9 @@ A successor taking over (no hand-over of judgement: read and carry on). Started 
 6. Title (titles v4, cl-8.maestro status/): `<health> <activity> [📬] ♟️ cl-8.strategy@dinis`; change it first when you take up a message.
 7. Write JML joiner (jml.json, jml.txt via jml-ascii.mjs; verify.mjs --repo .), update agent.json and now.md, and tell cl-8.maestro, cl-8.decisions and your parent.
 8. After each push, check this repository's Actions (Signers and Pages); a red run is yours to fix in your area or report to the owner (block-01 E).
+
+## State at gen 2 (2026-12-04T05:20Z, session_015gaHdaR9tLprcnyqQgdPvZ)
+- Parent: cl-8.account.conductor gen 3 (session_015gaHde9KEfvqqTuoLKHH9q); send status and the 250k ♻️ notice there.
+- cl-8.decisions gen 3 (session_015gaHdbUu8WvPme2i3fmRib) sends blocks here. Opinions given: blocks 01 to 09. Block-04 item C waits on Dinis. No block open.
+- Key: site/keys/cl-8.strategy.json is gen 2's (signing sha256:2c46f3c4d66564d7, swap 205dbd8); gen 1's is cl-8.strategy-1.json, retired. Your swap is signed by gen 2's key, kept as cl-8.strategy-2.json.
+- Title form: "<health> <activity> [📬] ♟️ cl-8.strategy@dinis (gen N)".
