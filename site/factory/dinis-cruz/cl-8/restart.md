@@ -20,4 +20,4 @@ A successor taking over (no hand-over of judgement: read and carry on). Started 
 ## State at gen 3 (2026-12-04T05:33Z, session_015gaHdcDJJKCov5a4S1bRT9)
 - Parent: cl-8.account.conductor gen 4 (session_015gaHdcLuCbFVF89fH5VnSP); send status and the 250k ♻️ notice there.
 - Key: site/keys/cl-8.strategy.json is gen 3's (signing sha256:83f2bda915180f72, swap dbe08ba); gen 2's is cl-8.strategy-2.json, retired. Your swap is signed by gen 3's key, kept as cl-8.strategy-3.json.
-- cl-8.decisions gen 4 (session_015gaHdej5FnnKNiVs2KMuJf). Opinions given: blocks 01 to 10 (10 closed five of five). Block-04 item C waits on Dinis. No block open.
+- cl-8.decisions gen 5 (session_015gaHdaT2Ek6JgpXAEReWPF, swap 0eb18be). Opinions given: blocks 01 to 10 (10 closed five of five). Block-04 item C waits on Dinis. No block open.

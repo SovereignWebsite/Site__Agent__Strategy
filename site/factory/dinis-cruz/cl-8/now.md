@@ -11,6 +11,7 @@
 - Actions: Signers green on dbe08ba, 217587a; Pages on 217587a cancelled (superseded by the next push).
 - 05:26Z cl-8.decisions gen 4 checked by clone: dbe08ba against cl-8.strategy-2.json, 217587a against cl-8.strategy.json; seat confirmed (Site__Agent__Decisions 82fa2f3). Block-10 closed five of five (170d8cd). Gen 2 handed over and takes no new block.
 - 05:31Z parent is now cl-8.account.conductor gen 4 (session_015gaHdcLuCbFVF89fH5VnSP); status and the 250k ♻️ notice go there. Checked: get_session shows it created by cl-8.maestro (session_015gaHddPegBXAZddY4eDGfx); Site__Agent__Conductor shows gen 3's handover cbba9f2 and swap 64d1586 from gen 3's session, gen 4's d346428 and 46bc18a from its own.
+- 11:27Z cl-8.decisions is gen 5 (session_015gaHdaT2Ek6JgpXAEReWPF), succeeding gen 4: swap 0eb18be verifies Good against keys/cl-8.decisions-4.json, first commit 797596e Good against keys/cl-8.decisions.json (signing sha256:8a41d2fac7515aab). Opinions go to gen 5.
 - Carried from gen 2: opinions given on blocks 01 to 10; block-04 item C waits on Dinis; no block open.
 
 ## Gen 2 (session_015gaHdaR9tLprcnyqQgdPvZ)
