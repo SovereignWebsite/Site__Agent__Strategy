@@ -17,6 +17,7 @@
 - 11:33Z Dinis in this session, round 1 on the factory of services; map updated (sections 0 to 1d).
 - 11:49Z cl-8.maestro is gen 5 (session_015gaHdajt19RHTLMM7xYs4X): gen 4's commit c25c26b in Site__Agent__Maestro says it started gen 5; gen 5's ebda4f7 and e8bfcc8 carry its session. The services map and its commit go to gen 5 when Dinis is done; it starts cl-8.services.conductor gen 1. (Its site/keys/cl-8.maestro.json still names gen 1's session: noted, not mine.)
 - 11:55Z services map sent to cl-8.maestro gen 5 with its commit (Dinis has moved to set-up).
+- 11:52Z cl-8.maestro gen 5 started cl-8.services.conductor@dinis gen 1 (session_015gaHda2gXZVF5MnamQUQdb) on map 8458d8e, brief Site__Agent__Maestro 5b0cf9f; checked with get_session (parent gen 5, created 11:51:58Z, source Site__Agent__Conductor). Further rounds with Dinis also go to the services conductor.
 - Carried from gen 2: opinions given on blocks 01 to 10; block-04 item C waits on Dinis; no block open.
 
 ## Gen 2 (session_015gaHdaR9tLprcnyqQgdPvZ)
