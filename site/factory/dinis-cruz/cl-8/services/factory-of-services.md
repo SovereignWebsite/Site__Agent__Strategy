@@ -1,0 +1,51 @@
+# Factory of services: starting map (draft for Dinis's rounds)
+
+Prepared by cl-8.strategy@dinis gen 3, 2026-12-04T11:35Z. Basis: Dinis's words in cl-8.maestro gen 3's session (session_015gaHdc5WjbPFDfv3Y5PQNZ), 11:27:10Z, read at source: "let's create a factory for services", self-contained services delivered as "either zip or vault", sold "at a particular price"; examples he named: website review, document review, analysis, visualisation, video (Higgsfield variations), security assessments. The result goes to cl-8.maestro gen 4 (session_015gaHddHcnE8uWGmc7GcNug), which builds the cells.
+
+No price, customer or sales figure below is real: every one is an open question for Dinis. "Exists" means a repository with that README line exists today (shallow clone, 11:33Z); it does not mean the service is ready to sell.
+
+## 1. What a service is (proposed shape, to confirm)
+1. One brief in (a URL, a document, a data file or a question), one sealed result out: a zip, or an SGit vault shared by link or key.
+2. A fixed scope, a fixed price and a stated turnaround, set by Dinis.
+3. Made by a cell of agents from parts the estate already runs, with a human check before it leaves.
+4. Each service has its own page (what you send, what you get, a sample, the price) and one way to order and pay.
+
+## 2. Candidate services from what the estate already makes
+1. Website review. Exists: Site__Review ("Design review as a service: rounds, ratings and what to fix"), today for Sovereign Websites only. Parts: Lambda Playwright and Web-Fetch cells, Site__Agent__QA, Site__Agent__Critic, Design. Gap: taking an outside site as input; a report format for a stranger.
+2. Security assessment, starting with UK Cyber Essentials readiness. Exists: AgileCell__Security__Cyber-Essentials ("for end users and consultants; forkable") and Site__Standards__Cyber-Essentials; Site__Agent__Security. Gap: what is assessed, from what evidence, and what we must not claim (we are not a certification body).
+3. Video, including Higgsfield variations. Exists: Site__Platform__Higgsfield, AgileCell__Video__Higgsfield-Showreel and about twenty AgileCell__Video__* cells, Site__Agent__Studio and its seats (Creative-Director, Art-Director, Story-Editor, Head-of-Production), ElevenLabs and Suno platforms for voice and music. Gap: a client brief and rights in what they send.
+4. Showcase site: a static site made from public information. Exists: AgileCell__Sites__Showcase (today unsolicited and marked unofficial) and the Site__Template__* repositories. As a paid service it is ordered by the organisation itself.
+5. Analysis and visualisation of a data set. Exists: Site__Agent__Data-Analyst (today GitHub data only, into JSON for films), Site__Agent__Data. Gap: handling a client's private data, which needs the vault as the delivery and intake.
+6. Document review. Nothing named for it yet. Parts: Writer, Critic, Counsel and Story-Editor seats. Gap: which documents (plans, policies, pitch decks, contracts) and what we must not give (legal advice).
+7. Cited evidence pack: archived, cited copies of web pages for a dispute or research. Exists: AgileCell__Service__Web-Archive (Wayback and Wikipedia copies, kept in vaults), Lambda Wayback. Fits the vault delivery well.
+8. Agents for agencies under a client's rules. Exists: Site__Services__Agencies (AI agents controlled by Agent Behaviour Policies). Larger than a one-off service; maybe a later tier.
+
+## 3. What the factory itself needs (common to every service)
+1. Intake: a brief form on a static page, and a way to receive files (send.sgit, the file-sharing focus Dinis named at 11:23Z, is the natural intake and delivery).
+2. Delivery: a zip, or a vault with a key; one receipt per order.
+3. Payment: the pay-per-use model Dinis named for the newspaper; AgileCell__Commerce__One-Catalogue ("one catalogue of products sold through many storefronts") as the catalogue.
+4. Compute: S-harness on the existing AWS set-up, the second focus he named at 11:23Z.
+5. Quality: a human sign-off step and a sample output per service before it is listed.
+6. Rules: the site stays static, no cookies, no tracking; anything with money, legal terms or private data is Dinis's decision.
+
+## 4. Go-to-market: first thoughts, to test with Dinis
+1. Start with services whose sample we can make from our own estate today (website review of a Sovereign Website, a Higgsfield variation of our own showreel, a Cyber Essentials readiness run on our own estate), so each listing carries a real sample without a client.
+2. One page per service on one services site; each sample is a real output, labelled as ours.
+3. Sell where Dinis already shows the work (talks, events, his network); no outreach to named people without his word.
+4. Pick two or three for the first cells before 8 Dec 13:00 rather than all eight.
+
+## 5. Open questions for Dinis
+1. Which two or three services first?
+2. Who buys first: organisations he meets, agencies, startups, or the general public?
+3. Price: a fixed price per service, tiers, or pay per use; in which currency; who sets and changes it?
+4. Brand and home: under Sovereign Website, sgit, S-harness, or a new name; which domain for the services site?
+5. Payment: which provider, which legal entity takes the money, and VAT? (Accountant and Counsel seats to advise; the decision is his.)
+6. Delivery default: zip, vault, or both; how long we keep a client's files?
+7. Human check: who signs off each delivery before it goes out?
+8. Limits: what we will not do (no certification, no legal advice, no private data without a vault)?
+9. Turnaround: hours or days per service?
+10. Which agent account runs the factory and its cells?
+
+## 6. Rounds with Dinis
+(Each round: what he said, read in this session; what changed in this map.)
+- Round 1: waiting for Dinis.
