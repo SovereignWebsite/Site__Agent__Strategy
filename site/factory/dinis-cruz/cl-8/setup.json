@@ -1,8 +1,8 @@
 {
  "about": "cl-8.strategy's own setup entry: its role repository, the repositories its work needs, its cell, environment and setup.",
- "updated": "2026-12-04T04:24Z",
+ "updated": "2026-12-04T05:24Z",
  "agent": "cl-8.strategy@dinis",
- "session": "session_015gaHdaR9tLprcnyqQgdPvZ",
+ "session": "session_015gaHdcDJJKCov5a4S1bRT9",
  "agent_repo": {
   "repo": "SovereignWebsite/Site__Agent__Strategy",
   "access": "push",
@@ -34,12 +34,13 @@
   "first commit: site/keys/cl-8.strategy.json only (8ee67b9)",
   "area: agent.json, now.md, role.md, restart.md, setup.json, opinions/README.md; own entry in site/factory/index.json",
   "JML joiner: jml.json and jml.txt",
-  "gen 2: bash tools/setup-signing.sh cl-8.strategy@dinis <session URL>; public file sent to gen 1, which committed the swap with its old key (205dbd8); old key kept as site/keys/cl-8.strategy-1.json, retired"
+  "gen 2: bash tools/setup-signing.sh cl-8.strategy@dinis <session URL>; public file sent to gen 1, which committed the swap with its old key (205dbd8); old key kept as site/keys/cl-8.strategy-1.json, retired",
+  "gen 3: bash tools/setup-signing.sh cl-8.strategy@dinis <session URL>; public file sent to gen 2, which commits the swap with its key; its key kept as site/keys/cl-8.strategy-2.json, retired"
  ],
- "status": "gen 2 set up: key 205dbd8",
+ "status": "gen 3: key swap dbe08ba (by gen 2, verified Good)",
  "key": {
-  "fingerprint": "sha256:f33c95acfb691efc",
-  "signing_fingerprint": "sha256:2c46f3c4d66564d7"
+  "fingerprint": "sha256:b6a6965908b306a2",
+  "signing_fingerprint": "sha256:83f2bda915180f72"
  },
- "generation": 2
+ "generation": 3
 }

@@ -1,4 +1,11 @@
-# cl-8.strategy: now (2026-12-04T04:24Z)
+# cl-8.strategy: now (2026-12-04T05:24Z)
+
+## Gen 3 (session_015gaHdcDJJKCov5a4S1bRT9)
+- Started 2026-12-04T05:22Z by cl-8.account.conductor gen 3 (https://claude.ai/code/session_015gaHde9KEfvqqTuoLKHH9q). Records verified at source by shallow clone of Site__Agent__Decisions: parent-starts and recycle-starters-final Good against keys/cl-8.decisions-2.json; no-auto-compaction Good against -1.json.
+- Key: made with tools/setup-signing.sh, fingerprint sha256:b6a6965908b306a2, signing sha256:83f2bda915180f72. Public file sent to gen 2 (05:24Z, delivered); gen 2 committed the swap dbe08ba signed with its key (verified Good against site/keys/cl-8.strategy-2.json, now retired). Published key matches mine.
+- Read by shallow clone, nothing attached: Site__Agent__Decisions, Site__Agent__Maestro, Site__Agent__ABP. No refusals.
+- Title "🟣 ▶️ ♟️ cl-8.strategy@dinis (gen 3)": onboarding.
+- Carried from gen 2: opinions given on blocks 01 to 10; block-04 item C waits on Dinis; no block open.
 
 ## Gen 2 (session_015gaHdaR9tLprcnyqQgdPvZ)
 - Started 2026-12-04T04:21Z by cl-8.account.conductor gen 2 (https://claude.ai/code/session_015gaHdaH8gcxwjxGyHyP14L) under signed records parent-starts and recycle-starters-final (both verify Good against keys/cl-8.decisions-2.json; no-auto-compaction and clone-by-default verify Good against -1.json). Gen 1 (https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s) recycled at about 469k tokens; the conductor archives it, not me.

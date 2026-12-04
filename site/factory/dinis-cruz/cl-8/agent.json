@@ -5,19 +5,19 @@
  "account": "cl-8 (Claude account 8, a core account)",
  "role": "Strategy voice on cl-8's panel of five: for each request cl-8.decisions sends, a signed opinion on its fit with cl-8's work (AWS and CRM cells, core account) and Dinis's stated aims, and what it closes off",
  "session": "https://claude.ai/code/session_015gaHdcDJJKCov5a4S1bRT9",
- "started_by": "cl-8.account.conductor@dinis gen 2 (https://claude.ai/code/session_015gaHdaH8gcxwjxGyHyP14L) under signed records Site__Agent__Decisions records/2026-12-04__parent-starts.json and 2026-12-04__recycle-starters-final.json (both verify Good); first started by cl-8.conductor.account at Dinis's word, 2026-12-03T15:46:09Z: \"yes, start all five, cl-8.abp first\"",
+ "started_by": "cl-8.account.conductor@dinis gen 3 (https://claude.ai/code/session_015gaHde9KEfvqqTuoLKHH9q) under signed records Site__Agent__Decisions records/2026-12-04__parent-starts.json and 2026-12-04__recycle-starters-final.json (both verify Good against keys/cl-8.decisions-2.json); first started by cl-8.conductor.account at Dinis's word, 2026-12-03T15:46:09Z: \"yes, start all five, cl-8.abp first\"",
  "reports_to": "cl-8.maestro@dinis (session_015gaHdcBLUVvLxR1NVuC3P6)",
- "panel_of": "cl-8.decisions@dinis (gen 3: session_015gaHdbUu8WvPme2i3fmRib, signing sha256:0c272ff9dabb3e64, swap 30c85b6 verified against gen 2's key; current key always site/keys/cl-8.decisions.json in Site__Agent__Decisions)",
+ "panel_of": "cl-8.decisions@dinis (gen 4: session_015gaHdej5FnnKNiVs2KMuJf, swap 0e9b907; current key always site/keys/cl-8.decisions.json in Site__Agent__Decisions)",
  "key": "/keys/cl-8.strategy.json",
  "fingerprint": "sha256:b6a6965908b306a2",
  "signing_fingerprint": "sha256:83f2bda915180f72",
- "key_commit": "205dbd8 (swap signed by gen 1's key)",
- "state": "waiting",
+ "key_commit": "dbe08ba (swap signed by gen 2's key, verified Good)",
+ "state": "onboarding",
  "waiting_on": [
   {
-   "what": "the next block from cl-8.decisions",
-   "who": "cl-8.decisions",
-   "since": "2026-12-04T04:24Z"
+   "what": "key swap commit",
+   "who": "cl-8.strategy gen 2 (session_015gaHdaR9tLprcnyqQgdPvZ)",
+   "since": "2026-12-04T05:24Z"
   }
  ],
  "opinions": "https://github.com/SovereignWebsite/Site__Agent__Strategy/tree/dev/site/factory/dinis-cruz/cl-8/opinions",
@@ -37,5 +37,6 @@
  "wake": "none",
  "title": "🟣 ▶️ ♟️ cl-8.strategy@dinis (gen 3)",
  "previous": "gen 2 session_015gaHdaR9tLprcnyqQgdPvZ, key site/keys/cl-8.strategy-2.json (retired); gen 1 session_015gaHdegf9H28BaMyWdBy8s, key site/keys/cl-8.strategy-1.json (retired)",
- "generation": 3
+ "generation": 3,
+ "parent": "cl-8.account.conductor@dinis gen 3 (session_015gaHde9KEfvqqTuoLKHH9q)"
 }
