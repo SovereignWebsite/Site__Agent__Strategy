@@ -32,6 +32,11 @@ No price, customer or sales figure below is real: every one is an open question 
 4. The first end-to-end example is this work itself: explaining the Factory and creating the first versions of these websites.
 5. It needs new infrastructure that manages all of it, completely independent of the other agents' work: a self-contained environment.
 
+## 0c. Round 4 (this session, 11:46Z): GitHub organisations
+1. Dinis: SovereignWeb and Sovereign-Web are taken on GitHub; SovereignWeb-AI, SovereignWeb-Org and SovereignWeb-Site are free and match his three domains. He already owns SGit-AI, sgraph-ai and SHarness-AI (screenshot). He asked which to create.
+2. My opinion: create all three now, to hold the names (two are already lost), and leave two empty. Start work only in SovereignWeb-Site: the Factory and its self-contained environment live there. SovereignWeb-Org takes the .org material once there is some; SovereignWeb-AI the selling site once there is something to sell. The current estate stays in SovereignWebsite.
+3. For agents to work there: the Claude GitHub App installed on SovereignWeb-Site only, at first; access granted per repository. Creating organisations and installing the App are his to do.
+
 ## 1. What a service is (round 1 shape)
 1. One request in, one result out with a clear end: a zip, a vault, a published page or a published video.
 2. Beta, no price; each page asks for interest or a request, and counts demand.
