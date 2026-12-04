@@ -1,0 +1,18 @@
+{
+  "agent": "cl-8.strategy@dinis",
+  "session": "https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s",
+  "status": "retired",
+  "fingerprint": "sha256:53e884085d3799d2",
+  "signing_fingerprint": "sha256:00e2183007813e6f",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBFJ+64+M5Ihrqk6SybjrooBIKDwJ8p9rEBC1+ZUO5YUBwCrRGQOnFCZpeYXXVt0oGLEtIp1Fa2Wr1ZgDmzEFbrE=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAuI3chQP6Ot4sac85zhP9\nqLvhPmAuY/I1jnWmGseBxl7fqNuvzimgFml0WmBw+Oc8P5DMDFlixIm6EXI5YAnB\nSNEPRRY1z6VAzzkk1HoJOMoVs8LyifXNGM/JCTPylV1RyU2aL5WZYlR1vyntE8Yh\nPGXdX7GRnvVlYigMQX2+VXzXrAQKNgOrax3lm+1Ac3h/t2l5N/B+ocx7LsQEq4Ac\nJV7QSPyzbrHp8TGehK5Q0iuGc901LQs2fkqx6IoPuFcXPNXfXj0V6Rwm5UurPjJ0\n072vxsgRXRoQ/2aluExcciybGM2Zpm8CKDzW23ALHRlZXufOowbdvnm/5HqMOHdp\nC6fL2TustgTxLNySMCcRo19FtMGHLf1oh0HzqJBxIm/KswnZ6+XBonxYbcf+ohX/\n2kZPQIT3PszrvRRvK6eiFqx7Jn5BWJsCcPcdQC5A3CUz7pieBiRLHqxc9XPkzF/+\nIbCAZr4r4PLSqx5q/G4hKA59mKt0lbuPjmbkOho7CNN4izu5fITXbZmkx1dzJez9\nKUKzYFCrWfzWroKg2etvVTL9kGE8u6xkbHxw1UDbpKUZXkM2B/JQE4KwEeyTivZs\nH+8fW7oUW4TUKOfnSEzMcL13RcrOdd380mDwOUIZcBpVKN5JWnE95BXC4ndKj+RJ\nJxubKPx18yDFHzkIwEOcN98CAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEUn7rj4zkiGuqTpLJuOuigEgoPAny\nn2sQELX5lQ7lhQHAKtEZA6cUJml5hddW3SgYsS0inUVrZavVmAObMQVusQ==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-8-strategy-sovereignwebsite",
+    "fingerprint": "sha256:53e884085d3799d2",
+    "signing_fingerprint": "sha256:00e2183007813e6f"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "retired": "2026-12-04T04:25Z: session recycled; successor cl-8.strategy@dinis gen 2 (session_015gaHdaR9tLprcnyqQgdPvZ), key in site/keys/cl-8.strategy.json"
+}
