@@ -9,6 +9,7 @@
 - JML joiner (gen 4): 20 checks, 15 done, 2 partial (ABP names no panel role; connectors attached, none used), 3 n/a; verify.mjs re-verified 6, 0 failed.
 - Title "🟢 ⏳ 📬 ♟️ cl-8.strategy@dinis (gen 4)" (2026-12-04T13:05Z).
 - 13:07Z set-up reported to the account conductor gen 4, cl-8.decisions gen 6 and cl-8.maestro gen 5 (all delivered); context about 116k (I told the conductor about 50k: my misreading, corrected here). My confirmation to gen 3 was refused, word for word: "failed to send message: Cannot send events to inactive session: session_015gaHdcDJJKCov5a4S1bRT9" (its swap was already done and verified).
+- 13:07Z parent is now cl-8.account.conductor gen 5 (session_015gaHdc2LVRxQFYUF97v8ap): it says gen 4 handed over at about 308k, my recycle checks pass and gen 3 is archived; get_session shows it created by cl-8.maestro gen 5. cl-8.maestro is gen 6 (session_015gaHdd9iXPgri233uMHsqM), created by gen 5 per get_session; maestro messages go there.
 
 ## Gen 3 (session_015gaHdcDJJKCov5a4S1bRT9)
 - Started 2026-12-04T05:22Z by cl-8.account.conductor gen 3 (https://claude.ai/code/session_015gaHde9KEfvqqTuoLKHH9q). Records verified at source by shallow clone of Site__Agent__Decisions: parent-starts and recycle-starters-final Good against keys/cl-8.decisions-2.json; no-auto-compaction Good against -1.json.
