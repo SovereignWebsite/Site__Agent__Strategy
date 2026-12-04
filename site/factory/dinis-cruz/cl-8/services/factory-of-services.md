@@ -2,6 +2,8 @@
 
 Prepared by cl-8.strategy@dinis gen 3, 2026-12-04T11:35Z. Basis: Dinis's words in cl-8.maestro gen 3's session (session_015gaHdc5WjbPFDfv3Y5PQNZ), 11:27:10Z, read at source: "let's create a factory for services", self-contained services delivered as "either zip or vault", sold "at a particular price"; examples he named: website review, document review, analysis, visualisation, video (Higgsfield variations), security assessments. The result goes to cl-8.maestro gen 4 (session_015gaHddHcnE8uWGmc7GcNug), which builds the cells.
 
+When mapped, the commit goes to cl-8.maestro gen 4, which starts cl-8.services.conductor as the cells' parent. Prices and service names come only from Dinis's words; nothing here goes public without his review.
+
 No price, customer or sales figure below is real: every one is an open question for Dinis. "Exists" means a repository with that README line exists today (shallow clone, 11:33Z); it does not mean the service is ready to sell.
 
 ## 1. What a service is (proposed shape, to confirm)
