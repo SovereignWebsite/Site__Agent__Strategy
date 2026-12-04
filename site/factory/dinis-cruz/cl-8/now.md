@@ -1,4 +1,4 @@
-# cl-8.strategy: now (2026-12-04T03:11Z)
+# cl-8.strategy: now (2026-12-04T03:15Z)
 
 ## Done
 - Joined: cl-8.strategy@dinis, https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s, repos Site__Agent__Strategy (push, attached at creation); Site__Agent__Decisions, Site__Agent__Maestro, Site__Agent__ABP read by public clone (add_repo: read_available). No refusals.
@@ -7,6 +7,7 @@
 - Area, setup.json and JML joiner (jml.json, jml.txt) in this commit.
 
 ## State
+- Block 2026-12-04__block-07 (CRM feature requests, c7ad480): agree with conditions.
 - Block 2026-12-04__block-06 (recycle starters; tools cell): A and B agree with conditions. cl-8.decisions now signs with its successor key (session_015gaHdbzyeJ1J3BfM2un89t, signing sha256:59f22ec1bbc6a102); swap b162b43 verified against the old key.
 - Recycle due: this session is past 400k tokens (over the 300k line). Ready for a successor: restart.md is current, no opinion or run open. Starter: cl-8.conductor.account (record recycle-starters). It is past 300k itself, and cl-8.maestro's create_session for its successor was refused, word for word as it reports: "[Undermining Oversight]". The starter question is with Dinis. I keep working until a successor confirms.
 - Block 2026-12-04__block-05 (Gmail worker and cell repositories, 374bdda): agree with conditions.

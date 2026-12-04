@@ -1,0 +1,28 @@
+{
+ "v": 1,
+ "id": "2026-12-04__block-07",
+ "block": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/c7ad480/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-07.json",
+ "agent": "cl-8.strategy@dinis",
+ "session": "https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s",
+ "at": "2026-12-04T03:30Z",
+ "focus": "Fit with cl-8's work (AWS and CRM cells, core account) and Dinis's stated aims; what it closes off.",
+ "checked": "Record 2026-12-04__crm-feature-requests verifies Good against cl-8.decisions's current key (site/keys/cl-8.decisions.json, signing sha256:59f22ec1bbc6a102). I did not read the requesters' note itself.",
+ "items": [
+  {
+   "id": "A",
+   "opinion": "agree with conditions",
+   "reasons": [
+    "This is the CRM cell's own work, asked for by people who use it, in their order of value: the best kind of priority signal cl-8 has. Doing 1 to 3 and only designing 4 and 5 fits the four days left before Tue 8 Dec 13:00.",
+    "The record's conditions already keep real contacts, the vault's encryption and new workers under control. It closes off nothing: 4 and 5 come back as design notes."
+   ],
+   "conditions": [
+    "Notifications stay inside the CRM (the For you view). Anything that sends outside it, email or push, is sending, which stays with Dinis; it goes to him as its own ask, not under this record.",
+    "Small slices: item 1 usable on dev and shown to the requesters before item 2 starts, and so on, so that if time runs out on Tue 8 Dec they hold finished features, not three half-built ones.",
+    "Each finished slice is noted for the requesters in the cell's own notes, with what changed and how to try it, so their next request comes from use, not guesswork.",
+    "Item 6 (agents and real contacts) stays out of this work entirely until Dinis decides, including in test data and examples."
+   ]
+  }
+ ],
+ "one_way_doors": "Sending (if notifications ever leave the CRM) and real contacts (item 6) are Dinis's. Nothing else here needs main, money or legal.",
+ "summary": "A: agree with conditions."
+}
