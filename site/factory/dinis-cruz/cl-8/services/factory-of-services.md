@@ -70,6 +70,7 @@ Proposed flow, end to end (for the services conductor to run and correct):
 6. Deliver: the PDF, plus the vault (sources, prompts, the flow of how it was made).
 7. Publish: the case on factory.sovereignweb.site; Dinis posts the PDF on LinkedIn.
 8. Learn: count it (signals in 0f.5), note the time and tokens it took, and what to change for request 0002.
+Status (services conductor, 13:04Z): queued as F-0003 in SovereignWeb-Site/Site__Factory (b6aba3a), made by cl-8.services.research gen 1; the repository is private and the site not live until Dinis opens it with Pages; cost goes to cl-8.accountant as OpenRouter usage plus session tokens.
 
 ## 1. What a service is (round 1 shape)
 1. One request in, one result out with a clear end: a zip, a vault, a published page or a published video.
