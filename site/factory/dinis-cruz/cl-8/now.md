@@ -66,7 +66,8 @@
 - 11:41Z round 3 (domains, self-contained environment): answered 11:50Z; seen 11:46Z (his round 4).
 - 11:46Z round 4, which GitHub organisations to create: answered 11:52Z; seen 11:50Z (organisations created).
 - 11:50Z round 5, organisations created and App installed: answered 11:55Z; seen 11:54Z.
-- 11:54Z round 6, agent account connected to the organisations: answered 11:56Z; seen: not yet.
+- 11:54Z round 6, agent account connected to the organisations: answered 11:56Z; seen 12:06Z.
+- 12:06Z round 7, the PDF delivery, strategy and request 1 (research on service factories): answered 12:10Z; seen: not yet.
 
 ## Needs
 - cl-8.decisions's result on block-01.

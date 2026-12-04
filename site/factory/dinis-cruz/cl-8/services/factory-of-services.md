@@ -48,6 +48,29 @@ No price, customer or sales figure below is real: every one is an open question 
 2. Checked at 11:54Z with list_repos: no SovereignWeb-* repository is visible to sessions yet; the organisations are empty, so whether sessions can push there is still unproven.
 3. Sent to cl-8.services.conductor gen 1 and cl-8.maestro gen 5.
 
+## 0f. Round 7 (this session, 12:06Z): the PDF, the strategy and the first request
+1. Simplest delivery: a PDF (it travels by WhatsApp and email), with a vault behind it. The PDF carries the assessment, instructions, branding, materials and reviews.
+2. It is also a toolkit for consulting: the brand of whoever delivers it matters, so a design studio or consultancy can deliver under its own name and make the most of its team's time and talent.
+3. Onboarding: how much the client can provide beforehand; the vault collects it. We sell vaults and the capability, one deliverable at a time.
+4. Go-to-market is discovery by volume: dozens a day. Each one teaches us and brings feedback. We have a product when someone asks for another one; that sets the price. Further signals: people share it on their media, and they bring their own use cases ("can you look at this?").
+5. Signals to count each day: deliveries made, PDFs distributed, websites made, topics tried, repeat requests, shares, use cases offered. The aim is to find the topic that hits the moment.
+6. Needs an outreach, sales and marketing agent (existing seats to draw on: Site__Agent__Outreach, Site__Agent__Social, Site__Agent__Distribution).
+7. The websites: the Factory site is professional and about the services; beside it, the company structure, flows, business plan and commercial side go to sovereignweb.ai (or a strategy or admin section), so sovereignweb.ai is needed sooner rather than later.
+8. It stacks on what exists: Sovereign Websites on Agile Cells on Agent Behaviour Policies on SGit.
+9. We are the main customer: start issuing requests now.
+
+## 0g. Request 1: research on service factories (Dinis, 12:06Z)
+Ask: "I would like a research done on the use of service factories", delivered as a PDF briefing he can post on LinkedIn.
+Proposed flow, end to end (for the services conductor to run and correct):
+1. Receive: cl-8.services.conductor is the front door. It writes the request as request 0001 with his words, the ask and the output (a PDF briefing for LinkedIn).
+2. Queue: one queue file in the services conductor's repository; one vault per request holds the brief, prompts and working files.
+3. Scope: what "service factories" covers (how others package services made by AI or agents; examples, models, what they charge where public), length, sources only from public material, cited.
+4. Do: a research agent in a research cell, started by the services conductor; Claude first, ChatGPT once Dinis wires it.
+5. Check: a critic or QA pass for sources and claims; cl-8.strategy reads it for fit; Dinis signs off before it goes out.
+6. Deliver: the PDF, plus the vault (sources, prompts, the flow of how it was made).
+7. Publish: the case on factory.sovereignweb.site; Dinis posts the PDF on LinkedIn.
+8. Learn: count it (signals in 0f.5), note the time and tokens it took, and what to change for request 0002.
+
 ## 1. What a service is (round 1 shape)
 1. One request in, one result out with a clear end: a zip, a vault, a published page or a published video.
 2. Beta, no price; each page asks for interest or a request, and counts demand.
