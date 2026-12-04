@@ -21,6 +21,7 @@
 - 12:04Z cl-8.decisions is gen 6 (session_015gaHdbRDPCrjwaUKz5MBt1): swap e5bb9b7 Good against keys/cl-8.decisions-5.json, first commit 5a0c77e Good against keys/cl-8.decisions.json. Opinions go there.
 - 13:05Z request 1 sent to cl-8.services.conductor and cl-8.maestro gen 5 (delivered).
 - ♻️ 13:06Z: about 240k, at the handover line; restart.md current; notice sent to the account conductor gen 4.
+- 13:03Z the account conductor gen 4 started cl-8.strategy gen 4 (session_015gaHdeYnsAiFaExCXD1mR4) from 623fada. I take its key file only from that session, commit the swap, keep mine as cl-8.strategy-3.json. No new work meanwhile. restart.md step 2 no longer names a fixed outgoing session.
 - Carried from gen 2: opinions given on blocks 01 to 10; block-04 item C waits on Dinis; no block open.
 
 ## Gen 2 (session_015gaHdaR9tLprcnyqQgdPvZ)
