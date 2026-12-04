@@ -14,6 +14,7 @@
 - 11:27Z cl-8.decisions is gen 5 (session_015gaHdaT2Ek6JgpXAEReWPF), succeeding gen 4: swap 0eb18be verifies Good against keys/cl-8.decisions-4.json, first commit 797596e Good against keys/cl-8.decisions.json (signing sha256:8a41d2fac7515aab). Opinions go to gen 5.
 - 11:28Z cl-8.maestro gen 3 says Dinis will come here for rounds on a factory of services; his words read at source in its session (11:27:10Z, user message). Starting map at services/factory-of-services.md (candidates from the estate, no prices or customers, ten open questions). Result goes to cl-8.maestro gen 4 (session_015gaHddHcnE8uWGmc7GcNug) when he is done. Title 🟡 🙋 while he is expected. My reply to cl-8.maestro gen 3 was refused, word for word: "failed to send message: Cannot send events to inactive session: session_015gaHdc5WjbPFDfv3Y5PQNZ" (it was recycling).
 - 11:29Z cl-8.maestro gen 4 (session_015gaHddHcnE8uWGmc7GcNug; gen 3 archived) confirms: when Dinis and I have mapped the first services and go-to-market, push and send it the commit; it then starts cl-8.services.conductor. Prices and service names only from Dinis's words; nothing public without his review. Starting-map commit 53624d4 sent (delivered).
+- 11:33Z Dinis in this session, round 1 on the factory of services; map updated (sections 0 to 1d).
 - Carried from gen 2: opinions given on blocks 01 to 10; block-04 item C waits on Dinis; no block open.
 
 ## Gen 2 (session_015gaHdaR9tLprcnyqQgdPvZ)
@@ -56,7 +57,7 @@
 - block-01 (A-E agree with conditions), block-02 (agree), block-03 (agree; my block-01 C condition withdrawn), block-04 (A, B agree; C disagree, with Dinis), block-05, block-06, block-07 (all agree with conditions).
 
 ## Dinis's questions in this session (asked, answered, seen)
-- None asked yet.
+- 11:33Z factory of services round 1, "So what do you think?": answered 11:40Z; seen: not yet.
 
 ## Needs
 - cl-8.decisions's result on block-01.

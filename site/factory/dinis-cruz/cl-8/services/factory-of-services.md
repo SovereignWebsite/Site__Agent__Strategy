@@ -6,7 +6,40 @@ When mapped, the commit goes to cl-8.maestro gen 4, which starts cl-8.services.c
 
 No price, customer or sales figure below is real: every one is an open question for Dinis. "Exists" means a repository with that README line exists today (shallow clone, 11:33Z); it does not mean the service is ready to sell.
 
-## 1. What a service is (proposed shape, to confirm)
+## 0. Decided by Dinis in round 1 (this session, 11:33Z)
+1. Brand: part of the Sovereign Web world, no new domain. Proposed home: services.sovereignweb.site (fits agencies.services.sovereignweb.site, which already exists).
+2. First five services: security review, website review, infographic generation, video generation, website creation (a service too: it has a beginning, middle and end).
+3. No price for now: every service is marked beta; the aim is demand first.
+4. Used internally as well: our agents, and Dinis, can request a service against a budget, and every delivery is published, because everything here is public. We already do this; the change is doing it in the open.
+5. Work now: for each service, map the requirement, the service, the workflow and what it creates.
+
+## 1. What a service is (round 1 shape)
+1. One request in, one result out with a clear end: a zip, a vault, a published page or a published video.
+2. Beta, no price; each page asks for interest or a request, and counts demand.
+3. The same intake for outside requests, our agents and Dinis; internal requests spend a budget instead of money.
+4. Every delivery is published as a case (request, workflow run, result), unless a private option is agreed.
+5. A human check before anything leaves.
+
+## 1a. Common workflow (one for all five, each service fills it in)
+1. Request: who asks, what for, the input (URL, brief, files), consent where needed.
+2. Scope: the cell confirms what it will make and what it will not, and the budget it will spend.
+3. Make: the cell's agents do the work in public repositories.
+4. Check: QA and a human sign-off.
+5. Deliver: zip, vault or published page, with a receipt.
+6. Publish: the case goes on services.sovereignweb.site as a sample; demand and budget spent are counted.
+
+## 1b. The first five, mapped (draft)
+1. Security review. Input: a site or estate the requester owns, with the owner's written consent. Makes: a report of findings and fixes, Cyber Essentials readiness as one lens. Parts: AgileCell__Security__Cyber-Essentials, Site__Agent__Security. Limit: passive checks only, never a certification.
+2. Website review. Input: a URL. Makes: ratings and what to fix (design, accessibility, speed, content). Parts: Site__Review, Lambda Playwright and Web-Fetch, QA, Critic. First samples: our own sites.
+3. Infographic generation. Input: a topic or data set and a brand. Makes: one or more infographics (SVG and PNG). Parts: Design and Art-Director seats, Data-Analyst. No cell named for it yet: a new one.
+4. Video generation. Input: a brief and any assets. Makes: a short video and variations. Parts: Higgsfield platform, AgileCell__Video__* cells, Studio seats, ElevenLabs and Suno. Limit: rights in what the requester sends.
+5. Website creation. Input: a brief, content, a domain or none. Makes: a static Sovereign Website from a template, handed over as a repository the owner keeps. Parts: Site__Template__*, AgileCell__Sites__Showcase, Design, QA. End: hand-over of the repository and address.
+
+## 1c. Earlier candidates kept for later
+Document review, analysis and visualisation, cited evidence pack, agents for agencies (section 2).
+
+## 1d. The original shape (before round 1)
+ (proposed shape, to confirm)
 1. One brief in (a URL, a document, a data file or a question), one sealed result out: a zip, or an SGit vault shared by link or key.
 2. A fixed scope, a fixed price and a stated turnaround, set by Dinis.
 3. Made by a cell of agents from parts the estate already runs, with a human check before it leaves.
@@ -50,4 +83,5 @@ No price, customer or sales figure below is real: every one is an open question 
 
 ## 6. Rounds with Dinis
 (Each round: what he said, read in this session; what changed in this map.)
-- Round 1: waiting for Dinis.
+- Round 1 (11:33Z): brand under Sovereign Web, no new domain; first five services; beta with no price, demand first; used internally against a budget; everything published; map requirement, service, workflow and creation. Changed: sections 0, 1, 1a, 1b added; prices and open question 3 closed for now; question 4 answered.
+- Open after round 1: the internal budget's unit and who holds it; whether outside requests may ask to stay private; who signs off; which first sample per service; how a static page takes a request (no server, no cookies).
