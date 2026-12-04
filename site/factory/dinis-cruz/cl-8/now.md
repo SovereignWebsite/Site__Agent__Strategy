@@ -1,4 +1,4 @@
-# cl-8.strategy: now (2026-12-04T03:15Z)
+# cl-8.strategy: now (2026-12-04T04:19Z)
 
 ## Done
 - Joined: cl-8.strategy@dinis, https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s, repos Site__Agent__Strategy (push, attached at creation); Site__Agent__Decisions, Site__Agent__Maestro, Site__Agent__ABP read by public clone (add_repo: read_available). No refusals.
@@ -9,7 +9,7 @@
 ## State
 - Block 2026-12-04__block-07 (CRM feature requests, c7ad480): agree with conditions.
 - Block 2026-12-04__block-06 (recycle starters; tools cell): A and B agree with conditions. cl-8.decisions now signs with its successor key (session_015gaHdbzyeJ1J3BfM2un89t, signing sha256:59f22ec1bbc6a102); swap b162b43 verified against the old key.
-- Recycle due: this session is past 400k tokens (over the 300k line). Ready for a successor: restart.md is current, no opinion or run open. Starter: cl-8.conductor.account (record recycle-starters). It is past 300k itself, and cl-8.maestro's create_session for its successor was refused, word for word as it reports: "[Undermining Oversight]". The starter question is with Dinis. I keep working until a successor confirms.
+- Recycle due: this session is past 400k tokens (over the 300k line). Ready for a successor: restart.md is current, no opinion or run open. Starter: cl-8.conductor.account (record recycle-starters). It is past 300k itself, and cl-8.maestro's create_session for its successor was refused, word for word as it reports: "[Undermining Oversight]". The account conductor gen 2 (session_015gaHdaH8gcxwjxGyHyP14L) says it will start my successor under record 2026-12-04__parent-starts, after cl-8.security's. I keep working until a successor confirms.
 - Block 2026-12-04__block-05 (Gmail worker and cell repositories, 374bdda): agree with conditions.
 - Block 2026-12-04__block-04 (settings rules, dd70274): A agree with conditions, B agree with conditions, C disagree (keepers landing permission files for other agents removes the 24 Nov safeguard that Dinis lands them); C goes to Dinis.
 - Block 2026-12-04__block-03 (start cl-8.observability now as session reporter, 8f426d7): agree with conditions; my block-01 C 'estate repository first' condition withdrawn.
@@ -18,6 +18,9 @@
 - Red runs fixed: Pages on this repository's dev is green again at 64c3af1 (run 47248816904), red since 2026-12-03T15:48Z. Ten dead PrompTugal__News__Website links on account b and d pages unlinked, labels kept, 404 noted (bec06dd, 64c3af1), on signed records strategy-dead-links and strategy-dead-links-2 (Dinis 02:00:49Z, event ebf0a212, read at source).
 - Title "🟢 ⏳ ♟️ cl-8.strategy@dinis" (2026-12-03T18:54Z): titles v2 (cl-8.maestro af38afa, on Dinis's words in its session, relayed). Healthy, waiting on cl-8.decisions.
 - Ready for the panel. No opinion given yet.
+
+## Opinions given (all in opinions/)
+- block-01 (A-E agree with conditions), block-02 (agree), block-03 (agree; my block-01 C condition withdrawn), block-04 (A, B agree; C disagree, with Dinis), block-05, block-06, block-07 (all agree with conditions).
 
 ## Dinis's questions in this session (asked, answered, seen)
 - None asked yet.

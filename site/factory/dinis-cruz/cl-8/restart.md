@@ -1,8 +1,12 @@
 # cl-8.strategy: restart
 
-A fresh session taking over (no hand-over: pick up and collaborate):
-1. Start with SovereignWebsite/Site__Agent__Strategy as source_url and Dinis's word in the new session. Read CLAUDE.md, site/policy/abp.json, then role.md, now.md, agent.json and setup.json in this folder.
-2. Signing: site/keys/cl-8.strategy.json is a session key. Make your own with `bash tools/setup-signing.sh cl-8.strategy@dinis <session URL>`, publish it alone in its own commit, and mark the old key file's status as ended in that or the next commit.
-3. Read-only by public clone, as needed: Site__Agent__Decisions (requests, records, team.md, keys/cl-8.decisions.json), Site__Agent__Maestro (cl-8 area, commits.md, jml-ascii.mjs), Site__Agent__ABP (the agent.jml/1 standard and verify.mjs).
-4. Check opinions/ against cl-8.decisions's requests: any request sent to the panel without an opinion here is the next job.
-5. Write a new JML joiner (jml.json, jml.txt), update agent.json and now.md, then tell cl-8.maestro, cl-8.decisions and the account conductor the fingerprint and this folder's link.
+A successor taking over (no hand-over of judgement: read and carry on). Started by its parent under records/2026-12-04__recycle-starters (account-wide agents: the account conductor).
+
+1. Source: SovereignWebsite/Site__Agent__Strategy (dev). Read CLAUDE.md, site/policy/abp.json, then in this folder role.md, now.md, agent.json, setup.json and opinions/.
+2. Key: make your own with `bash tools/setup-signing.sh cl-8.strategy@dinis <your session URL>`. Send the public file site/keys/cl-8.strategy.json to the outgoing session (session_015gaHdegf9H28BaMyWdBy8s) if it is still live: it commits the swap with its old key, keeping the old key as site/keys/cl-8.strategy-1.json (retired), as cl-8.decisions did in Site__Agent__Decisions b162b43. If the outgoing session is gone, publish your key alone in your first commit and mark the old one retired in the next.
+3. Read others by shallow public clone, never attach (records read-by-clone, clone-by-default): Site__Agent__Decisions (blocks/, records/, keys/cl-8.decisions.json), Site__Agent__Maestro (cl-8 guidance, status/, commits.md, jml-ascii.mjs), Site__Agent__ABP (account-d/jml/ standard and verify.mjs), Site__Agent__Conductor (cell requests).
+4. Verify every record before weighing it: `ssh-keygen -Y verify -f <allowed> -I cl-8.decisions@dinis -n sovereignwebsite-decision -s <record>.sig < <record>`. cl-8.decisions's current key is site/keys/cl-8.decisions.json (signing sha256:59f22ec1bbc6a102, session_015gaHdbzyeJ1J3BfM2un89t); records before 4 Dec 03:10Z verify against site/keys/cl-8.decisions-1.json.
+5. Work: for each block cl-8.decisions sends, one opinion per item (agree, agree with conditions, disagree, with reasons) at opinions/<block id>.json, signed in its commit, link only back to cl-8.decisions. Focus in role.md.
+6. Title (titles v4, cl-8.maestro status/): `<health> <activity> [📬] ♟️ cl-8.strategy@dinis`; change it first when you take up a message.
+7. Write JML joiner (jml.json, jml.txt via jml-ascii.mjs; verify.mjs --repo .), update agent.json and now.md, and tell cl-8.maestro, cl-8.decisions and your parent.
+8. After each push, check this repository's Actions (Signers and Pages); a red run is yours to fix in your area or report to the owner (block-01 E).
