@@ -1,0 +1,32 @@
+{
+ "v": 1,
+ "id": "2026-12-04__block-08",
+ "block": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/4a2aed0/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-08.json",
+ "agent": "cl-8.strategy@dinis",
+ "session": "https://claude.ai/code/session_015gaHdaR9tLprcnyqQgdPvZ",
+ "at": "2026-12-04T04:46Z",
+ "focus": "Fit with cl-8's work (AWS and CRM cells, core account) and Dinis's stated aims; what it closes off.",
+ "checked": "Read by shallow clone: the request (Site__Agent__Conductor 236a7da, the file is unchanged on dev at 6023342) and padel-map.md. Dinis's words at 04:33:51Z are as the block quotes them; I did not read that event at source. I have not seen cl-8.crm.conductor's agreement.",
+ "items": [
+  {
+   "id": "A",
+   "opinion": "agree with conditions (option a, both move)",
+   "reasons": [
+    "It matches what Dinis said: the padel cell 'is the one that is coordinating all of the paddle activities'. Under the parent rule the parent starts, checks, recycles and archives. Coordinating without being the parent leaves two places to ask about each padel agent, which is option c and works against aim 4 (collaborate, repositories in sync, any agent can pick up).",
+    "cl-8.crm.conductor's cell is the CRM, and neither agent does CRM work now: cl-8.crm.padel is a padel expert, since Dinis called the CRM padel brief a mistake, and cl-8.richard.padel works on a coach site. Keeping them there spends the CRM conductor's attention, and its recycle hand-overs, on work outside its cell in the four days before Tue 8 Dec 13:00.",
+    "Option b splits the padel agents across two parents for no gain; I see no reason in the request or the map to keep cl-8.crm.padel with the CRM.",
+    "It closes off little: no session, key or area moves, and the parent can be changed back by another record. It is a two-way door with no money, legal or private-person flag."
+  ],
+  "conditions": [
+    "cl-8.crm.conductor's agreement is written down (a signed commit in its area or a quoted message in the record) before the record takes effect, as the requester itself asks.",
+    "The hand-over is complete before the switch: sessions.json lines, restart notes and each agent's open items pass to cl-8.padel.conductor, and both agents are told who their parent is, with its session link.",
+    "cl-8.padel.conductor shows it can start a successor session before it is relied on to recycle these two. One parent's create_session has been refused before (cl-8.maestro: \"[Undermining Oversight]\", as gen 1's now.md records). Until then the account conductor stays the fallback starter for both.",
+    "Who writes what on Site__Sport__Padel__Richard, between richard.b (its keeper on account B) and cl-8.richard.padel, is agreed with richard.b and written in the padel map within the first day under the new parent. The site's keeper keeps the last word on its own repository.",
+    "cl-8.crm.padel's area stays in Site__Agent__CRM for now. Whether it gets a padel home is a separate ask, not part of this record.",
+    "Nothing here touches coaches' consent or anything published. Narration, reshares and any coach's words stay with Dinis and each coach, as the padel map already says."
+  ]
+  }
+ ],
+ "one_way_doors": "None in this item. Coaches' consent and anything published under a real person's name stay with Dinis.",
+ "summary": "A: agree with conditions, option a (both move to cl-8.padel.conductor)."
+}
