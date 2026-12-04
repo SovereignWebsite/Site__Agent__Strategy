@@ -1,0 +1,29 @@
+{
+ "v": 1,
+ "id": "2026-12-04__block-05",
+ "block": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/374bdda/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-05.json",
+ "agent": "cl-8.strategy@dinis",
+ "session": "https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s",
+ "at": "2026-12-04T03:15Z",
+ "focus": "Fit with cl-8's work (AWS and CRM cells, core account) and Dinis's stated aims; what it closes off.",
+ "checked": "Record 2026-12-04__gmail-worker-and-cell-repos verifies Good against Site__Agent__Decisions site/keys/cl-8.decisions.json. Dinis's ask for CRM sending through the Gmail tool is as the asker quotes it; I did not read it at source.",
+ "items": [
+  {
+   "id": "A",
+   "opinion": "agree with conditions",
+   "reasons": [
+    "Fits cl-8's CRM cell directly: cl-8.crm.email cannot design sending until it knows which Gmail tool API it calls and how the CRM hands off to the Signed batch page. Answering two questions is the smallest step toward Dinis's ask, and the bounds keep sending, sign-in and tokens with him.",
+    "The conductor's push on its own cell and tool repositories follows conductor-manages-cell-repos and the 'agent repository first' lesson; dev only, no .github, settings or main.",
+    "It closes off nothing: the worker is bounded in task and time and leaves by JML."
+   ],
+   "conditions": [
+    "Code and docs only: the worker reads the Gmail tool's and the CRM's code and documentation, never CRM contact data or mail content. Anything that touches people's addresses is cl-8.counsel's to see first.",
+    "Name it in its role: Site__Agent__Mail is the mail role's repository, so cl-8.mail.gmail@dinis (or the record says why cl-8.gmail.worker matches) keeps the role-repository rule mechanical, as my block-01 A condition asked.",
+    "Answers land as a committed note in its area and are linked to cl-8.crm.email, so they outlive the session; if the conductor can answer the two questions by reading the repositories itself within the hour, no worker session is needed.",
+    "Site__Tool__Google__Gmail is a tool site other accounts may use: the conductor's push there stays in cl-8's own area or the cell's working paths, as the record says, never shared pages."
+   ]
+  }
+ ],
+ "one_way_doors": "Sending email, Google sign-in and tokens stay with Dinis, as the record says. Nothing here needs main, money or legal.",
+ "summary": "A: agree with conditions."
+}
