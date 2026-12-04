@@ -58,7 +58,8 @@
 
 ## Dinis's questions in this session (asked, answered, seen)
 - 11:33Z factory of services round 1, "So what do you think?": answered 11:40Z; seen 11:36Z (his round 2).
-- 11:36Z round 2, name and domain (factory.services or factory.sk.ai?): answered 11:45Z; seen: not yet.
+- 11:36Z round 2, name and domain (factory.services or factory.sk.ai?): answered 11:45Z; seen 11:41Z (his round 3).
+- 11:41Z round 3 (domains, self-contained environment): answered 11:50Z; seen: not yet.
 
 ## Needs
 - cl-8.decisions's result on block-01.

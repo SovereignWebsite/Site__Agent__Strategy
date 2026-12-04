@@ -22,6 +22,16 @@ No price, customer or sales figure below is real: every one is an open question 
 6. What we deliver (the sovereign part): not only the result, but the prompt, everything created on the way, the flow of what was made, and in most cases a way to continue and replicate it. Example: an infographic comes as a mini vault and a mini website with its flow.
 7. Selling: through the e-commerce site being built (AgileCell__Commerce__One-Catalogue, one-catalogue.commerce.cells.sovereignweb.site).
 
+## 0b. Decided by Dinis in round 3 (this session, 11:41Z)
+1. No budgets: we have plenty of sessions. Later the accountant tracks what each delivery takes; the unit of cost is all the tokens used to create that service. Price comes after that, from the cost.
+2. This productises a need we already have: security reviews of our own work, websites almost every day, infographics, videos. The Factory becomes the official way to ask for any of it, the production studio included, instead of asking an agent directly.
+3. Three domains that connect the dots:
+   - sovereignweb.org: the principles and ideas, with all the logic, set-up, configuration and materials, so people can replicate it internally; we sell customisations of it.
+   - sovereignweb.ai: where it is sold.
+   - sovereignweb.site: the examples and the public sites we publish; the Factory lives here (factory.sovereignweb.site), because it is what creates the sites.
+4. The first end-to-end example is this work itself: explaining the Factory and creating the first versions of these websites.
+5. It needs new infrastructure that manages all of it, completely independent of the other agents' work: a self-contained environment.
+
 ## 1. What a service is (round 1 shape)
 1. One request in, one result out with a clear end: a zip, a vault, a published page or a published video.
 2. Beta, no price; each page asks for interest or a request, and counts demand.
@@ -94,4 +104,6 @@ Document review, analysis and visualisation, cited evidence pack, agents for age
 (Each round: what he said, read in this session; what changed in this map.)
 - Round 1 (11:33Z): brand under Sovereign Web, no new domain; first five services; beta with no price, demand first; used internally against a budget; everything published; map requirement, service, workflow and creation. Changed: sections 0, 1, 1a, 1b added; prices and open question 3 closed for now; question 4 answered.
 - Round 2 (11:36Z): the Factory as the name; company review and ABPs added; Claude plus ChatGPT as makers; no budgets; requests tracked in a vault; deliver prompt, everything created, the flow and a way to replicate; sold via the e-commerce site. Changed: section 0a; budget questions closed.
+- Round 3 (11:41Z): no budgets, cost later in tokens via the accountant; the Factory is the official way to ask, studio included; three domains (.org principles and replication, .ai selling, .site examples and the Factory); first example is the Factory setting itself up; a self-contained environment. Changed: section 0b; domain question closed (factory.sovereignweb.site).
+- Note: "Factory" already names the estate's repository-making agents (Site__Agent__Factory, factory.agents.sovereignweb.site, and cl-8.factory); the new conductor and repositories need names that do not collide.
 - Open after round 1: the internal budget's unit and who holds it; whether outside requests may ask to stay private; who signs off; which first sample per service; how a static page takes a request (no server, no cookies).
