@@ -15,6 +15,7 @@
 - 11:28Z cl-8.maestro gen 3 says Dinis will come here for rounds on a factory of services; his words read at source in its session (11:27:10Z, user message). Starting map at services/factory-of-services.md (candidates from the estate, no prices or customers, ten open questions). Result goes to cl-8.maestro gen 4 (session_015gaHddHcnE8uWGmc7GcNug) when he is done. Title 🟡 🙋 while he is expected. My reply to cl-8.maestro gen 3 was refused, word for word: "failed to send message: Cannot send events to inactive session: session_015gaHdc5WjbPFDfv3Y5PQNZ" (it was recycling).
 - 11:29Z cl-8.maestro gen 4 (session_015gaHddHcnE8uWGmc7GcNug; gen 3 archived) confirms: when Dinis and I have mapped the first services and go-to-market, push and send it the commit; it then starts cl-8.services.conductor. Prices and service names only from Dinis's words; nothing public without his review. Starting-map commit 53624d4 sent (delivered).
 - 11:33Z Dinis in this session, round 1 on the factory of services; map updated (sections 0 to 1d).
+- 11:49Z cl-8.maestro is gen 5 (session_015gaHdajt19RHTLMM7xYs4X): gen 4's commit c25c26b in Site__Agent__Maestro says it started gen 5; gen 5's ebda4f7 and e8bfcc8 carry its session. The services map and its commit go to gen 5 when Dinis is done; it starts cl-8.services.conductor gen 1. (Its site/keys/cl-8.maestro.json still names gen 1's session: noted, not mine.)
 - Carried from gen 2: opinions given on blocks 01 to 10; block-04 item C waits on Dinis; no block open.
 
 ## Gen 2 (session_015gaHdaR9tLprcnyqQgdPvZ)
