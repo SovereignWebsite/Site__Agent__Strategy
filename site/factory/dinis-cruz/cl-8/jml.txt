@@ -1,44 +1,49 @@
-+==============================================================================+
-| AGENT JML  JOINER  cl-8.strategy@dinis                                       |
-| account cl-8   at 2026-12-03T15:55Z                                          |
-| https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s                      |
-+==============================================================================+
-| IDENTITY      [##########] 5/5                                               |
-|   [x] name                     Name as signed and session title              |
-|   [x] session                  Session                                       |
-|   [x] key-published            Own signing key published                     |
-|   [x] signing-verified         My commits verify against my key              |
-|   [x] area                     Area files and index entry                    |
-+------------------------------------------------------------------------------+
-| MANDATE       [##########] 4/4                                               |
-|   [x] instructs                Who instructs                                 |
-|   [x] mandate           (self) The words that started me                     |
-|   [x] reports-to               Who I report to                               |
-|   [x] role                     Role, does and never                          |
-+------------------------------------------------------------------------------+
-| POLICY        [########..] 3/4                                               |
-|   [x] abp                      ABP in force                                  |
-|   [~] grant                    My role in the ABP                            |
-|         > none: unidentified; the ABP names no panel role and the keeper is  |
-|   [x] claude-md                CLAUDE.md read                                |
-|   [x] hold                     No HOLD.md                                    |
-+------------------------------------------------------------------------------+
-| REPOSITORIES  [##########] 1/1                                               |
-|   [x] repos                    Repositories and access                       |
-+------------------------------------------------------------------------------+
-| ACCESS        [########..] 4/5                                               |
-|   [~] connectors        (self) Connectors                                    |
-|         > attached, none used, none granted                                  |
-|   [x] secrets           (self) Secrets held                                  |
-|   [-] vaults            (self) Vaults                                        |
-|   [-] schedules         (self) Scheduled wakes                               |
-|         > agent.json wake: none                                              |
-|   [-] sessions                 May start or archive sessions                 |
-|         > never: listed under What I never do                                |
-+------------------------------------------------------------------------------+
-| OTHER         [##########] 1/1                                               |
-|   [x] panel-seat               Seat on cl-8's panel of five                  |
-+------------------------------------------------------------------------------+
-| done 15  partial 2  missing 0  n/a 3   of 20                                 |
-| [x] done  [~] partial  [ ] missing  [-] n/a  (self) self-attested            |
-+==============================================================================+
+**JML joiner: cl-8.strategy@dinis**
+
+cl-8, 2026-12-04T04:26Z
+
+15 of 20 done, 2 partial, 0 missing, 3 n/a.
+
+**Identity** 5/5
+
+- ✅ name
+- ✅ session
+- ✅ key-published
+- ✅ signing-verified
+- ✅ area
+
+**Mandate** 4/4
+
+- ✅ instructs
+- ✅ mandate (self-attested)
+- ✅ reports-to
+- ✅ role
+
+**Policy** 3/4
+
+- ✅ abp
+- 🟠 grant
+  - none: unidentified; the ABP names no panel role and the keeper is strategy.b
+- ✅ claude-md
+- ✅ hold
+
+**Repositories** 1/1
+
+- ✅ repos
+
+**Access** 4/5
+
+- 🟠 connectors (self-attested)
+  - attached, none used, none granted
+- ✅ secrets (self-attested)
+- ➖ vaults (self-attested)
+- ➖ schedules (self-attested)
+  - agent.json wake: none
+- ➖ sessions
+  - never: listed under What I never do
+
+**Other** 1/1
+
+- ✅ panel-seat
+
+✅ done, 🟠 partial, ❌ missing, ➖ n/a.

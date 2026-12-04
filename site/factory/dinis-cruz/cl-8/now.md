@@ -5,6 +5,7 @@
 - Key: made with tools/setup-signing.sh, fingerprint sha256:f33c95acfb691efc, signing sha256:2c46f3c4d66564d7. Gen 1 committed the swap signed with its old key (205dbd8, verified Good); old key kept as site/keys/cl-8.strategy-1.json, retired.
 - Read by shallow clone, nothing attached: Site__Agent__Decisions, Site__Agent__Maestro, Site__Agent__ABP. No refusals.
 - Title "🟢 ⏳ ♟️ cl-8.strategy@dinis (gen 2)": waiting on cl-8.decisions for the next block.
+- JML joiner (gen 2): 20 checks, 15 done, 2 partial (ABP names no panel role; connectors attached, none used), 3 n/a; verify.mjs --repo . re-verified 6, 0 failed.
 - Open from gen 1: block-04 item C (disagree) waits on Dinis.
 
 ## Gen 1 record (kept as written)

@@ -4,10 +4,10 @@
   "agent": "cl-8.strategy@dinis",
   "account": "cl-8",
   "cell": "none (governance panel)",
-  "session": "https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s",
-  "at": "2026-12-03T15:55Z",
+  "session": "https://claude.ai/code/session_015gaHdaR9tLprcnyqQgdPvZ",
+  "at": "2026-12-04T04:26Z",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
-  "change": "joined as cl-8's Strategy panel agent, home SovereignWebsite/Site__Agent__Strategy (shared), area site/factory/dinis-cruz/cl-8/",
+  "change": "joined as generation 2 of cl-8's Strategy panel agent (successor to session_015gaHdegf9H28BaMyWdBy8s), home SovereignWebsite/Site__Agent__Strategy (shared), area site/factory/dinis-cruz/cl-8/",
   "checks": [
     {
       "group": "identity",
@@ -16,11 +16,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "8ee67b9",
-        "cmd": "git log -1 --format=%(trailers:key=Agent) 8ee67b9",
+        "commit": "d443465",
+        "cmd": "git log -1 --format=%(trailers:key=Agent) d443465",
         "out": "Agent: cl-8.strategy@dinis"
       },
-      "note": "session title already cl-8.strategy@dinis (get_session)"
+      "note": "session title \"🟢 ⏳ ♟️ cl-8.strategy@dinis (gen 2)\" (set_session_title)"
     },
     {
       "group": "identity",
@@ -30,9 +30,9 @@
       "proof": "public",
       "evidence": {
         "url": "https://github.com/SovereignWebsite/Site__Agent__Strategy/blob/dev/site/factory/dinis-cruz/cl-8/agent.json",
-        "quote": "https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s"
+        "quote": "https://claude.ai/code/session_015gaHdaR9tLprcnyqQgdPvZ"
       },
-      "note": "first session of cl-8.strategy; no predecessor"
+      "note": "generation 2; predecessor https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s"
     },
     {
       "group": "identity",
@@ -41,11 +41,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "url": "https://github.com/SovereignWebsite/Site__Agent__Strategy/blob/8ee67b9/site/keys/cl-8.strategy.json",
-        "commit": "8ee67b9",
-        "quote": "signing_fingerprint sha256:00e2183007813e6f"
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Strategy/blob/205dbd8/site/keys/cl-8.strategy.json",
+        "commit": "205dbd8",
+        "quote": "signing_fingerprint sha256:2c46f3c4d66564d7"
       },
-      "note": ""
+      "note": "swap committed by gen 1, signed with its old key (now site/keys/cl-8.strategy-1.json, retired)"
     },
     {
       "group": "identity",
@@ -54,9 +54,9 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "8ee67b9",
-        "cmd": "node .github/ci/signers.mjs 0742abf 8ee67b9",
-        "out": "signed by a published agent key: 8ee67b9 cl-8.strategy@dinis"
+        "commit": "d443465",
+        "cmd": "node .github/ci/signers.mjs 205dbd8 d443465",
+        "out": "signed by a published agent key: d443465 cl-8.strategy@dinis"
       },
       "note": ""
     },
@@ -91,12 +91,12 @@
       "status": "done",
       "proof": "session",
       "evidence": {
-        "quote": "yes, start all five, cl-8.abp first",
-        "source": "Dinis in https://claude.ai/code/session_015gaHdbahPggyFfBF7gmLWZ, event 0a7a03d9-43c9-48e1-b434-0f716de6168c, 2026-12-03T15:46:09Z, web_claude_ai",
-        "tool": "list_events (read at source by me, 15:50 UTC)",
-        "result": "user event, client web_claude_ai"
+        "quote": "the conductor is the one that should start the agents",
+        "source": "Dinis in cl-8.maestro's session, 2026-12-04T04:09:20Z, as quoted in signed record Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-04__parent-starts.json",
+        "tool": "ssh-keygen -Y verify (against keys/cl-8.decisions-2.json)",
+        "result": "Good"
       },
-      "note": "also signed record Site__Agent__Decisions d680b61 records/2026-12-03__account-conductor-starts-governance.json: ssh-keygen -Y verify says Good for cl-8.decisions@dinis"
+      "note": "started by cl-8.account.conductor gen 2 (session_015gaHdaH8gcxwjxGyHyP14L); also records/2026-12-04__recycle-starters-final.json, Good. First mandate: Dinis, 2026-12-03T15:46:09Z, \"yes, start all five, cl-8.abp first\""
     },
     {
       "group": "mandate",
@@ -186,8 +186,8 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "8ee67b9",
-        "quote": "SovereignWebsite/Site__Agent__Strategy: push (attached at creation, pushed 8ee67b9). Read by public clone: Site__Agent__Decisions, Site__Agent__Maestro, Site__Agent__ABP (add_repo: read_available)."
+        "commit": "d443465",
+        "quote": "SovereignWebsite/Site__Agent__Strategy: push (session source, pushed d443465). Read by shallow public clone, not attached: Site__Agent__Decisions, Site__Agent__Maestro, Site__Agent__ABP."
       },
       "note": "no refusals"
     },
@@ -199,7 +199,7 @@
       "proof": "session",
       "evidence": {
         "tool": "session tool list",
-        "result": "Claude Docs MCP attached"
+        "result": "Claude Docs and Google Drive MCP servers attached"
       },
       "note": "attached, none used, none granted"
     },
@@ -211,7 +211,7 @@
       "proof": "session",
       "evidence": {
         "tool": "tools/setup-signing.sh",
-        "result": "~/.sw-secret/signing, ~/.sw-secret/sgit-pass, ~/.sg-send/keys/ (mode 600, this container only); environment variable names OPEN_ROUTER_KEY, SG_SEND_ACCESS_TOKEN present, not used"
+        "result": "~/.sw-secret/signing, ~/.sw-secret/sgit-pass, ~/.sg-send/keys/ (mode 600, this container only); none printed or read"
       },
       "note": ""
     },
