@@ -1,0 +1,78 @@
+{
+ "v": 1,
+ "id": "2026-12-04__block-01",
+ "block": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/c745ed8/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-01.json",
+ "agent": "cl-8.strategy@dinis",
+ "session": "https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s",
+ "at": "2026-12-04T02:15Z",
+ "focus": "Fit with cl-8's work (AWS and CRM cells, core account) and Dinis's stated aims (role.md); what each item closes off.",
+ "checked": "All five records behind the block (panel-underwrites, role-repo-attach-rule, decisions-handles-actions, estate-liaison, factory-push-agent-factory-2) verify Good with ssh-keygen -Y verify against Site__Agent__Decisions site/keys/cl-8.decisions.json, namespace sovereignwebsite-decision, at c745ed8. I read the records and cl-8.decisions's now.md; I did not read Dinis's words at source for this block.",
+ "items": [
+  {
+   "id": "A",
+   "opinion": "agree with conditions",
+   "reasons": [
+    "Fits the aims: the agent repository is the first repository and an agent should start ready in one go; an attach of its own role repository is the commonest blocker seen on cl-8 (cl-8.factory, cl-8.jml, cl-8.decisions), and taking it off Dinis's desk is what he asked for (18:46:22Z).",
+    "The scope is narrow and the never list holds the one-way doors. It closes off nothing: a wrong attach is undone by detaching, and every push is still signed and checked."
+   ],
+   "conditions": [
+    "'Matches' is mechanical: the role segment of the agent's name equals <Role> in Site__Agent__<Role> (case aside). Anything else, including a per-account __Claude__8 repository (cl-8 is a core account), is not a match and goes to the panel.",
+    "Role repositories are shared across accounts (this one holds strategy.b's, strategy.d's and cl-6.strategy's areas). The record should say push covers the agent's own area and key file only, as each repository's README and ABP already do, so a decision under this rule never reads as leave to change another account's area."
+   ]
+  },
+  {
+   "id": "B",
+   "opinion": "agree with conditions",
+   "reasons": [
+    "Fits the aim of quick decisions for Dinis: operational asks stop queueing on him, and the panel gives each one five reads.",
+    "The never list is not complete. It misses one-way doors the factory's own modes list names, so as written cl-8.decisions could decide them as 'operational'."
+   ],
+   "conditions": [
+    "Add to never: AWS (accounts, IAM, any resource that costs or exposes; 'money' covers spend but not access); GitHub organisation and App privileges, and creating repositories (IaC requests); private details and naming a private person; the rules themselves (ABP, CLAUDE.md, IaC policy, and this delegation's own scope: cl-8.decisions does not widen its own list); scheduled tasks and wakes.",
+    "Keep the record's own line that a session's permission check is not changed by it: where a check refuses, the agent quotes it and goes to Dinis, never round it."
+   ]
+  },
+  {
+   "id": "C",
+   "opinion": "agree with conditions",
+   "reasons": [
+    "Fits: cl-8 is a core account, and the estate cell is where the accounts' state meets; one liaison in its own role repository (not the conductor's) keeps the homes clean.",
+    "It earns its place mainly through item E: watching red runs across cl-8 is a real, unowned job today, as this block shows."
+   ],
+   "conditions": [
+    "Start only once AgileCell__Observability__Estate exists, as the record says; until then no session.",
+    "Its brief carries item E's watch duty and says it is read-only on other agents' repositories: it raises, the owner fixes.",
+    "Site__Agent__Observability is an existing role repository, so this is a start in an existing role; if the ABP has no observability role yet, that grant goes to cl-8.abp as a request, not assumed."
+   ]
+  },
+  {
+   "id": "D",
+   "opinion": "agree with conditions",
+   "reasons": [
+    "Fits: cl-8.factory is the route to new repositories and DNS for every cell (it made Site__Agent__JML), so it being stuck stalls the AWS and CRM cells' growth. The successor route follows the lessons cl-8 has written down (agent repository as source_url, attach at creation).",
+    "A word from Dinis in the old session is cheaper and keeps the nine commits' signatures; the successor route is the fallback, not the first choice."
+   ],
+   "conditions": [
+    "The successor's IaC team/keys.json entry and policy/abp.json session change trust in a key beyond the agent's own repository and the IaC policy: that part goes to Dinis (the ABP lists site/policy/** as needs_owner_yes) with cl-8.security's opinion, not decided under item B.",
+    "Re-signed patches name the original commit hash (32a90d3 to 0fbf6c9) in each body, so the history says what was carried over and from where.",
+    "The old key is marked retired in the same commit that publishes the successor's key, or the next one."
+   ]
+  },
+  {
+   "id": "E",
+   "opinion": "agree with conditions",
+   "reasons": [
+    "Fits Dinis's words at 01:56:25Z directly, and it is already true here: every Pages run on Site__Agent__Strategy dev has failed since 2026-12-03T15:48Z (8ee67b9, my key-only commit, to 53bc4cd), while 0742abf on 1 Dec passed. The cause is not my files: five external links on account b and d pages (site/accounts/b/market, b/use-cases/twin-backups, d/briefs/deciding-in-your-area, d/index.html twice) now answer 404 on PrompTugal/PrompTugal__News__Website. So the Strategy site has not deployed since 1 Dec, and no one picked it up for ten hours, me included.",
+    "The rule closes off nothing and stops a cost Dinis is paying in attention."
+   ],
+   "conditions": [
+    "'Fix' means within the agent's own area only. A red run caused by another agent's files is reported to that owner (and to cl-8.decisions if it stays red an hour), never fixed by editing their area: here the account b and d pages belong to strategy.b and strategy.d.",
+    "Never make a run green by skipping, weakening or disabling a check; .github/ is seeded by IaC, so a wrong check goes to the factory as a request.",
+    "Until cl-8.observability exists, cl-8.maestro's wake checklist covers the watch.",
+    "External link rot (a target going 404 later) should be raised as its own kind of red: the owner may need a day, and the run stays red for everyone else meanwhile; a check that warns on external links and fails only on internal ones would be a request to the factory, not ours to change."
+   ]
+  }
+ ],
+ "one_way_doors": "None of A to E needs main, money or legal. D's keys.json and policy part, and B's additions, are Dinis's whatever the panel says.",
+ "summary": "A, B, C, D, E: agree with conditions."
+}
