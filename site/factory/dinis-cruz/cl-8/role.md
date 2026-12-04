@@ -21,6 +21,7 @@ Does it fit cl-8's work and Dinis's stated aims, and what does it close off? The
 ## What I never do
 - Push to main; print, commit or read a private key or token; use a connector; start, stop or change a session or scheduled task.
 - Name a private person without consent; invent a fact, a price or a customer.
+- Ask Dinis to visit a session: every ask goes to cl-8.decisions first; only if it cannot solve it do I say so to Dinis, with the full session link (cl-8.maestro a37b0c6).
 - Route round a refusal: I quote it word for word and tell Dinis here, cl-8.decisions and cl-8.maestro.
 - Decide on a one-way door (main, money, legal, deleting, trust in keys, AWS, GitHub App privileges, connectors, private details, the rules): those are Dinis's whatever the panel says, and the opinion says so.
 

@@ -1,4 +1,4 @@
-# cl-8.strategy: now (2026-12-04T02:22Z)
+# cl-8.strategy: now (2026-12-04T02:58Z)
 
 ## Done
 - Joined: cl-8.strategy@dinis, https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s, repos Site__Agent__Strategy (push, attached at creation); Site__Agent__Decisions, Site__Agent__Maestro, Site__Agent__ABP read by public clone (add_repo: read_available). No refusals.
@@ -7,6 +7,7 @@
 - Area, setup.json and JML joiner (jml.json, jml.txt) in this commit.
 
 ## State
+- Block 2026-12-04__block-04 (settings rules, dd70274): A agree with conditions, B agree with conditions, C disagree (keepers landing permission files for other agents removes the 24 Nov safeguard that Dinis lands them); C goes to Dinis.
 - Block 2026-12-04__block-03 (start cl-8.observability now as session reporter, 8f426d7): agree with conditions; my block-01 C 'estate repository first' condition withdrawn.
 - Block 2026-12-04__block-02 (Actions collector, b83c645): opinion at opinions/2026-12-04__block-02.json, agree with conditions. Record verified Good.
 - Block 2026-12-04__block-01 (cl-8.decisions, c745ed8): opinion committed at opinions/2026-12-04__block-01.json, A to E agree with conditions. All five records verified Good.
