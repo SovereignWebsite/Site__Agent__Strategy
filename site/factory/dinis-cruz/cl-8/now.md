@@ -1,4 +1,13 @@
-# cl-8.strategy: now (2026-12-04T04:19Z)
+# cl-8.strategy: now (2026-12-04T04:24Z)
+
+## Gen 2 (session_015gaHdaR9tLprcnyqQgdPvZ)
+- Started 2026-12-04T04:21Z by cl-8.account.conductor gen 2 (https://claude.ai/code/session_015gaHdaH8gcxwjxGyHyP14L) under signed records parent-starts and recycle-starters-final (both verify Good against keys/cl-8.decisions-2.json; no-auto-compaction and clone-by-default verify Good against -1.json). Gen 1 (https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s) recycled at about 469k tokens; the conductor archives it, not me.
+- Key: made with tools/setup-signing.sh, fingerprint sha256:f33c95acfb691efc, signing sha256:2c46f3c4d66564d7. Gen 1 committed the swap signed with its old key (205dbd8, verified Good); old key kept as site/keys/cl-8.strategy-1.json, retired.
+- Read by shallow clone, nothing attached: Site__Agent__Decisions, Site__Agent__Maestro, Site__Agent__ABP. No refusals.
+- Title "🟢 ⏳ ♟️ cl-8.strategy@dinis (gen 2)": waiting on cl-8.decisions for the next block.
+- Open from gen 1: block-04 item C (disagree) waits on Dinis.
+
+## Gen 1 record (kept as written)
 
 ## Done
 - Joined: cl-8.strategy@dinis, https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s, repos Site__Agent__Strategy (push, attached at creation); Site__Agent__Decisions, Site__Agent__Maestro, Site__Agent__ABP read by public clone (add_repo: read_available). No refusals.
