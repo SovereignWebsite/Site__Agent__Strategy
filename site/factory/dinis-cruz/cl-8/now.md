@@ -8,7 +8,7 @@
 
 ## State
 - Block 2026-12-04__block-06 (recycle starters; tools cell): A and B agree with conditions. cl-8.decisions now signs with its successor key (session_015gaHdbzyeJ1J3BfM2un89t, signing sha256:59f22ec1bbc6a102); swap b162b43 verified against the old key.
-- Recycle due: this session is past 400k tokens (over the 300k line). Ready for a successor: restart.md is current, no opinion or run open. Starter: cl-8.conductor.account (record recycle-starters).
+- Recycle due: this session is past 400k tokens (over the 300k line). Ready for a successor: restart.md is current, no opinion or run open. Starter: cl-8.conductor.account (record recycle-starters). It is past 300k itself, and cl-8.maestro's create_session for its successor was refused, word for word as it reports: "[Undermining Oversight]". The starter question is with Dinis. I keep working until a successor confirms.
 - Block 2026-12-04__block-05 (Gmail worker and cell repositories, 374bdda): agree with conditions.
 - Block 2026-12-04__block-04 (settings rules, dd70274): A agree with conditions, B agree with conditions, C disagree (keepers landing permission files for other agents removes the 24 Nov safeguard that Dinis lands them); C goes to Dinis.
 - Block 2026-12-04__block-03 (start cl-8.observability now as session reporter, 8f426d7): agree with conditions; my block-01 C 'estate repository first' condition withdrawn.
