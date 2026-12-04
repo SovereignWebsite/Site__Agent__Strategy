@@ -48,7 +48,7 @@ No price, customer or sales figure below is real: every one is an open question 
 2. Checked at 11:54Z with list_repos: no SovereignWeb-* repository is visible to sessions yet; the organisations are empty, so whether sessions can push there is still unproven.
 3. Sent to cl-8.services.conductor gen 1 and cl-8.maestro gen 5.
 
-## 0f. Round 7 (this session, 12:06Z): the PDF, the strategy and the first request
+## 0f. Round 7 (this session, about 13:02Z): the PDF, the strategy and the first request
 1. Simplest delivery: a PDF (it travels by WhatsApp and email), with a vault behind it. The PDF carries the assessment, instructions, branding, materials and reviews.
 2. It is also a toolkit for consulting: the brand of whoever delivers it matters, so a design studio or consultancy can deliver under its own name and make the most of its team's time and talent.
 3. Onboarding: how much the client can provide beforehand; the vault collects it. We sell vaults and the capability, one deliverable at a time.
@@ -59,7 +59,7 @@ No price, customer or sales figure below is real: every one is an open question 
 8. It stacks on what exists: Sovereign Websites on Agile Cells on Agent Behaviour Policies on SGit.
 9. We are the main customer: start issuing requests now.
 
-## 0g. Request 1: research on service factories (Dinis, 12:06Z)
+## 0g. Request 1: research on service factories (Dinis, about 13:02Z)
 Ask: "I would like a research done on the use of service factories", delivered as a PDF briefing he can post on LinkedIn.
 Proposed flow, end to end (for the services conductor to run and correct):
 1. Receive: cl-8.services.conductor is the front door. It writes the request as request 0001 with his words, the ask and the output (a PDF briefing for LinkedIn).

@@ -19,6 +19,8 @@
 - 11:55Z services map sent to cl-8.maestro gen 5 with its commit (Dinis has moved to set-up).
 - 11:52Z cl-8.maestro gen 5 started cl-8.services.conductor@dinis gen 1 (session_015gaHda2gXZVF5MnamQUQdb) on map 8458d8e, brief Site__Agent__Maestro 5b0cf9f; checked with get_session (parent gen 5, created 11:51:58Z, source Site__Agent__Conductor). Further rounds with Dinis also go to the services conductor.
 - 12:04Z cl-8.decisions is gen 6 (session_015gaHdbRDPCrjwaUKz5MBt1): swap e5bb9b7 Good against keys/cl-8.decisions-5.json, first commit 5a0c77e Good against keys/cl-8.decisions.json. Opinions go there.
+- 13:05Z request 1 sent to cl-8.services.conductor and cl-8.maestro gen 5 (delivered).
+- ♻️ 13:06Z: about 240k, at the handover line; restart.md current; notice sent to the account conductor gen 4.
 - Carried from gen 2: opinions given on blocks 01 to 10; block-04 item C waits on Dinis; no block open.
 
 ## Gen 2 (session_015gaHdaR9tLprcnyqQgdPvZ)
@@ -66,8 +68,8 @@
 - 11:41Z round 3 (domains, self-contained environment): answered 11:50Z; seen 11:46Z (his round 4).
 - 11:46Z round 4, which GitHub organisations to create: answered 11:52Z; seen 11:50Z (organisations created).
 - 11:50Z round 5, organisations created and App installed: answered 11:55Z; seen 11:54Z.
-- 11:54Z round 6, agent account connected to the organisations: answered 11:56Z; seen 12:06Z.
-- 12:06Z round 7, the PDF delivery, strategy and request 1 (research on service factories): answered 12:10Z; seen: not yet.
+- 11:54Z round 6, agent account connected to the organisations: answered 11:56Z; seen 13:02Z.
+- 13:02Z round 7, the PDF delivery, strategy and request 1 (research on service factories): answered 13:05Z; seen: not yet.
 
 ## Needs
 - cl-8.decisions's result on block-01.
