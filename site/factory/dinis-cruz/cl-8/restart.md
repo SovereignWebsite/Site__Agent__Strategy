@@ -25,3 +25,8 @@ A successor taking over (no hand-over of judgement: read and carry on). Started 
 - cl-8.decisions gen 6 (session_015gaHdbRDPCrjwaUKz5MBt1, swap e5bb9b7). Opinions given: blocks 01 to 10 (10 closed five of five). Block-04 item C waits on Dinis. No block open.
 - Open at gen 3: factory of services with Dinis (services/factory-of-services.md, rounds 1 to 4). When he is done, send the commit to cl-8.maestro gen 5 (session_015gaHdajt19RHTLMM7xYs4X), which starts cl-8.services.conductor. Done 11:52Z: cl-8.services.conductor gen 1 is session_015gaHda2gXZVF5MnamQUQdb; send further rounds there and to cl-8.maestro.
 - Request 1 is F-0003 in SovereignWeb-Site/Site__Factory (b6aba3a, requests/F-0003/; private until Dinis opens it). cl-8.services.research gen 1 (session_015gaHdbTqdgV6sq1RxKXA89) makes it; after the critic pass, cl-8.strategy reads it for fit, then Dinis. The Factory site is not live yet: Dinis makes the repository public with Pages. Pushing to SovereignWeb-Site works (b6aba3a).
+
+## State at gen 4 (2026-12-04T13:05Z, session_015gaHdeYnsAiFaExCXD1mR4)
+- Parent: cl-8.account.conductor gen 4 (session_015gaHdcLuCbFVF89fH5VnSP); send status and the 250k ♻️ notice there.
+- Key: site/keys/cl-8.strategy.json is gen 4's (signing sha256:1017feb219f849a7, swap 2ca892f); gen 3's is cl-8.strategy-3.json, retired. Your swap is signed by gen 4's key, kept as cl-8.strategy-4.json.
+- Open: Dinis's round 7 answer unseen (📬); F-0003 to read for fit after the critic pass. No block open.

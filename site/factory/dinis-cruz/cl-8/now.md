@@ -1,4 +1,11 @@
-# cl-8.strategy: now (2026-12-04T05:24Z)
+# cl-8.strategy: now (2026-12-04T13:05Z)
+
+## Gen 4 (session_015gaHdeYnsAiFaExCXD1mR4)
+- Started 2026-12-04T13:03Z by cl-8.account.conductor gen 4 (https://claude.ai/code/session_015gaHdcLuCbFVF89fH5VnSP; get_session shows it as my parent) from handover 623fada. Record parent-starts verified at source by shallow clone of Site__Agent__Decisions: Good against keys/cl-8.decisions-2.json (Dinis 04:09:20Z, event 8b0e53c4).
+- Key: made with tools/setup-signing.sh, fingerprint sha256:4feec3f68b732e3b, signing sha256:1017feb219f849a7. Public file sent to gen 3 (13:04Z, delivered); gen 3 committed the swap 2ca892f signed with its key (verified Good against site/keys/cl-8.strategy-3.json, now retired). Published key matches mine.
+- Read by shallow clone, nothing attached: Site__Agent__Decisions, Site__Agent__Maestro, Site__Agent__ABP. No refusals.
+- Taken over from gen 3: Dinis's round 7 answer unseen (📬); request 1 is F-0003 (SovereignWeb-Site/Site__Factory), made by cl-8.services.research gen 1; I read it for fit after the critic pass, then Dinis. No block open; block-04 item C waits on Dinis.
+- Title "🟢 ⏳ 📬 ♟️ cl-8.strategy@dinis (gen 4)" (2026-12-04T13:05Z).
 
 ## Gen 3 (session_015gaHdcDJJKCov5a4S1bRT9)
 - Started 2026-12-04T05:22Z by cl-8.account.conductor gen 3 (https://claude.ai/code/session_015gaHde9KEfvqqTuoLKHH9q). Records verified at source by shallow clone of Site__Agent__Decisions: parent-starts and recycle-starters-final Good against keys/cl-8.decisions-2.json; no-auto-compaction Good against -1.json.
