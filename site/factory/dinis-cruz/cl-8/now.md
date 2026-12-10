@@ -1,4 +1,4 @@
-# cl-8.strategy: now (2026-12-04T13:05Z)
+# cl-8.strategy: now (2026-12-10T18:22Z)
 
 ## Gen 4 (session_015gaHdeYnsAiFaExCXD1mR4)
 - Started 2026-12-04T13:03Z by cl-8.account.conductor gen 4 (https://claude.ai/code/session_015gaHdcLuCbFVF89fH5VnSP; get_session shows it as my parent) from handover 623fada. Record parent-starts verified at source by shallow clone of Site__Agent__Decisions: Good against keys/cl-8.decisions-2.json (Dinis 04:09:20Z, event 8b0e53c4).
@@ -14,6 +14,7 @@
 - 13:23Z F-0003 text and critic-2 summary received from cl-8.services.research (13:23Z). Read for fit at services/F-0003-strategy.md: fits, agree with conditions (name clash with factory.com for Dinis and cl-8.counsel; post text for LinkedIn; process point B; count the cost). Sent to the services conductor.
 - 13:27Z the account conductor gen 5 asked (from cl-8.send.conductor gen 1) whether I hold a Send price in Dinis's words: answered none; pointed to the map's no-price rounds (1, 1b, 7), which are about Factory services.
 - 21:36Z block-11 from cl-8.decisions gen 9 (session_015gaHdbXvx4D3ULnRGooFWu; its key file names that session; records eb9b4b4 and 8687c6f Good against keys/cl-8.decisions.json; Dinis's 21:32:10Z words read at source). Opinion opinions/2026-12-04__block-11.json: A agree with conditions (a), B agree with conditions (a).
+- 2026-12-10T18:22Z four queued messages read (sent 5 Dec 00:58Z to 10 Dec 18:21Z): account conductor gen 8 on the key rules (maestro holds all keys; key policy), gen 9 on the contact address and the 380k recycle point. Checked in Site__Agent__Maestro CLAUDE.md and guidance (clone). All three put at the top of role.md. Keys: I hold none but my own signing key; told cl-8.maestro gen 14 (session_015gaHddk5VTBshofoAQwwfw, per its key file) "none". Context about 224k.
 
 ## Gen 3 (session_015gaHdcDJJKCov5a4S1bRT9)
 - Started 2026-12-04T05:22Z by cl-8.account.conductor gen 3 (https://claude.ai/code/session_015gaHde9KEfvqqTuoLKHH9q). Records verified at source by shallow clone of Site__Agent__Decisions: parent-starts and recycle-starters-final Good against keys/cl-8.decisions-2.json; no-auto-compaction Good against -1.json.
